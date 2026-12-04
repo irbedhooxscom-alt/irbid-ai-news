@@ -1,16 +1,7 @@
 {
-  "updated": "2026-12-04T18:49:01.807091+00:00",
-  "count": 85,
+  "updated": "2026-12-04T19:57:19.049546+00:00",
+  "count": 67,
   "news": [
-    {
-      "title": "وزارة الصحة بغزة: نقص الوقود يهدد بانهيار الخدمات العلاجية في المستشفيات - قناة المملكة",
-      "description": "وزارة الصحة بغزة: نقص الوقود يهدد بانهيار الخدمات العلاجية في المستشفيات &nbsp;&nbsp; قناة المملكة",
-      "link": "https://news.google.com/rss/articles/CBMivARBVV95cUxPS0QySTAyOW0zLUVhUXAwWkFFdVBsZURQS291UTJQMlJPdGF0eHlKc1V2M25MbmF0M2RoTEVvVG1ONl9MaGdrbFRET0dvTFE1dkxkUzRuSGZ1RzBJaHRxTHIyaXlYandGWndfQmdPUWZHNG9meTJkb3VFZEowb2c5M3NkRDdGd0g3MXZ5aXZsaWMwcXNaYVFmV0oxdkJldFRNZnltRzZFV19Hbll4M1NrQnc4bFdpd3hrWENiZF9hTzN4T1dNVVdLMnFBckxkWXZxcEZISENUZGw1cklpU3hJUFZWQ0Z3azdzTldLRktUTzJ3NV9ud3MwYUFCQXB3Vzl6b2dYcXhEMHpma2Q5NERQQnVOdjN0MVR5NjVmZXBETFMydUxDUE93UC1vYnh2dEtJbVR4N0U1WlBLNHdsNVdEMk95QnEzWk04akJwNkpfci1jbGd5VVBuMFBjUS1sZ0dKSFhxOV9ZNjRiVkxHS0hEd3VfQlNsbDREWmppTWhOeUdHOE9oYWR3U0o2QWFBRTlYajN2T0drcTNfazBQSFBMdmVaUUR5Q0tZc0RRR2dxbzJHVGVhWXdnbTJWSHFhNEEyR3h5cy1DcnUyNFhGV2ZDWGFCTmdCMVBSbF95bXNURENUTk1NWGpnM0NVRlZYcU5LQ1dwcVhzOHpFMVJGaktWRTlWd2xSNHMyY29sWHNuY2hoeEFjYVZPNTMwcVhhdlFQcTFtdTlncVllVnBfSl9ydG9mWjczU2EzOEd3UA?oc=5",
-      "published": "2026-12-04T18:22:59+00:00",
-      "region": "الأردن",
-      "category": "مجتمع",
-      "source": "قناة المملكة"
-    },
     {
       "title": "برعاية ملكية.. الأردن يستضيف الاثنين مؤتمرا دوليا حول تعزيز الالتزام بالقانون الدولي الإنساني - قناة المملكة",
       "description": "برعاية ملكية.. الأردن يستضيف الاثنين مؤتمرا دوليا حول تعزيز الالتزام بالقانون الدولي الإنساني &nbsp;&nbsp; قناة المملكة",
@@ -19,6 +10,15 @@
       "region": "الأردن",
       "category": "أخبار عامة",
       "source": "قناة المملكة"
+    },
+    {
+      "title": "الدوري الاردني يقلب حسابات الصدارة في الأردن بفوز الحسين إربد - تركيا عاجل",
+      "description": "الدوري الاردني يقلب حسابات الصدارة في الأردن بفوز الحسين إربد &nbsp;&nbsp; تركيا عاجل",
+      "link": "https://news.google.com/rss/articles/CBMilAJBVV95cUxQeFZSWEItUThMNTZNSE9FUzBYVUdDbXVxcUJQbjZUUUZjOVFZUnphRkdKVUtBWTRrcFhLVnBaS2t5TE1oYnc0UTVBeUV2MXl1bDNfUXNrUDRIb2FFMHp2U25PWEZCSW83WDA3MXNLYV83ZDVmeTFtb21iakx1MHNHTzI5OUlUZWxFNnhMQTJvU2xlNXBEWGhDQUhKdHZlZEdLTl9VQXFEbW40cWhwQk4wNXFoYkRILWlHQW5MTDU4OVd6dlltUjhJdDdMeXJobzU2T2RRb2g1ZFRFTGpOSjZkR3JOMldaRkduRzRCc01GdzZLN0YwRUZaZ2c2UElRSHhEYzZDUFBtbVE5LVp2TExYZWJneVQ?oc=5",
+      "published": "2026-12-04T18:17:56+00:00",
+      "region": "إربد",
+      "category": "رياضة",
+      "source": "تركيا عاجل"
     },
     {
       "title": "الفيصلي يحسم القمة أمام الوحدات بدوري المحترفين لكرة القدم - جريدة الدستور",
@@ -57,24 +57,6 @@
       "source": "صراحة نيوز"
     },
     {
-      "title": "Al-Jazeera Jordan U21 ضد الحسين إربد تحت 21 النتيجة المباشرة, المواجهات المباشرة والتشكيلات - Sofascore",
-      "description": "Al-Jazeera Jordan U21 ضد الحسين إربد تحت 21 النتيجة المباشرة, المواجهات المباشرة والتشكيلات &nbsp;&nbsp; Sofascore",
-      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOM1psSmN5NmE5bDF2bWhGVHllZ2FlWHRLcVdrWXZtNVZkZU44WnpuenRCcTRjOEVydkY2UUtqbFpfLVpBd1Faano4VURXX0RCd1pOQ0RsdnJvVzhrYWJjbmdONFplbGJTWG9VSWlRVnQ0OWxyYVhNZUZvWFhRdFM1NGcyYU1HM3V0OHRYcG9JcUE1S1htQXJ2T1dGRkY?oc=5",
-      "published": "2026-12-04T13:56:59+00:00",
-      "region": "إربد",
-      "category": "رياضة",
-      "source": "Sofascore"
-    },
-    {
-      "title": "نائبة لبنانية لـ \"المملكة\": لا يمكن لحزب الله أن يشكك بالدولة مع كل قرار لا يناسبه - قناة المملكة",
-      "description": "نائبة لبنانية لـ \"المملكة\": لا يمكن لحزب الله أن يشكك بالدولة مع كل قرار لا يناسبه &nbsp;&nbsp; قناة المملكة",
-      "link": "https://news.google.com/rss/articles/CBMikARBVV95cUxORmVVaVMwRkd2QTlSZnptaVJlcnZOb0ZqQ0JYcmZ5U2ZRZHg5eEtJNnJhRFU0WG5MX2tuYWtFR21ZZGRJdG5rdUZjcHlxVmJlb3RnbkloX2daZjdxQVhkVjVsUFFmTXgydVNQRjNLN3dnRTZfUjRFdDFmcXBnXzRmN2h0MVpPUlJ5NnBWSlNTTHFxcDJjZ0xwREZJRmpqNVNFSWZ5a2dwZU9MdzBpN1E1Ul9jSHJzOF95cjNrbXRUOEtiVFE1WjFOZlhVRmZWXzZ4Y2pGMmxaQWZOY1duTDZ5Q2hiTnIyZVdsM2RlaVJ6WVdtb0haZ1ZCSWRjRUdvUGpCUUIyWWRWdFA0cGhRTkQ0RWk2WXFnSF81cXNUcWxhS3F3dVhrMW9SajBIYXVpczF4ODM0MTNVcEQ5S0hyZXZxOFVfQldHRkhSMnNzY0h1X25ZR3RGMGNMSUxMTlNMaUVqcGtZUEJYMzlidkp1Nko0LVV6WWhmN3otUWtYMnlDanJQdHlxMllKY0NEZFNRUi1oamZmR1RHalJaSE5OTDlVZ1FDd2pjLVBzSWI2aHhjaF9Oc05LUUtHbEVyU0VoOHJ1MHNSNm45a083WElzN19BMWFfY3VQLWFiMG1XZ1R6SmMwWFMxVi1IbWdlS0QxQWtJVVNDaUg4QlpNdFZzd1QwQXJiTUNyZFJ1TDdVV082Tmw?oc=5",
-      "published": "2026-12-04T13:37:08+00:00",
-      "region": "الأردن",
-      "category": "أخبار عامة",
-      "source": "قناة المملكة"
-    },
-    {
       "title": "سفير الكويت في الأردن يشيد بدور المبادرات الخيرية في دعم الفئات الأكثر احتياجاً - خليجيون",
       "description": "سفير الكويت في الأردن يشيد بدور المبادرات الخيرية في دعم الفئات الأكثر احتياجاً &nbsp;&nbsp; خليجيون",
       "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE8tNXNhT2k4ZTVkdUk3cHJmclBTa1BiQ0lkaFJuV2pYU19IVnVZem1KSjRDbllQWldVazB5eHR3d0t3UFNGaEwxV1d3?oc=5",
@@ -102,15 +84,6 @@
       "source": "شبكة تواصل الإخبارية"
     },
     {
-      "title": "فلسطين المحتلة - قناة المملكة",
-      "description": "فلسطين المحتلة &nbsp;&nbsp; قناة المملكة",
-      "link": "https://news.google.com/rss/articles/CBMi1gJBVV95cUxOMGhwbHRVcTl0UEwzcFAzdlhyTWxUclJGUng2bXhpSF9mR2cxbkx1YXNKWlNiOGh5bS1IbkktQ0ZIb2s4R05DZWFqWmVLTENGYUhSSk5FYk1KUHk1WEtVZ00xOVpwT3pQNktFY0J0YjJSLXkwelE4TmZUY2c5Qk1iTnYxc1drN3JiSTRSRmhZd3J0WmNsdXRnUVNCZlV1c1FqS056RkVBYkNUMm1TNk1zQXZ6TUJ5U3N6UHFQY09URkRwNk9CVXE0YndWcVVJOC00R1hEQXJ6WURIS0ViakhUYnBZbjZjelVYYXBNS3hSM0Rvbm56TC1wQjFUeUhkU0tUbi1KMEFhRWoxbHRUSkV4TFdha25pMVVxa2pQcmFxV1d5ZXRhb3M1RmNQVlk1cXgtRGM5ZEJrTlpmYVJySHZVSmpzZjF3T0o3bXI4Mkxod3VmVjB4cWc?oc=5",
-      "published": "2026-12-04T11:06:33+00:00",
-      "region": "الأردن",
-      "category": "أخبار عامة",
-      "source": "قناة المملكة"
-    },
-    {
       "title": "مبادرة الوفاء لإربد تعزّي عشيرة آل إرشيدات بوفاة المهندس معن إرشيدات - وكالة عمون الاخبارية",
       "description": "مبادرة الوفاء لإربد تعزّي عشيرة آل إرشيدات بوفاة المهندس معن إرشيدات &nbsp;&nbsp; وكالة عمون الاخبارية",
       "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1GUHpEY3haV3k4WnpvcmROYjJnTkR5TnZId2lNRnB5Vm4ydnF2M1dTa01mQkNaa0RzbzdWcmRLNldDcGtFVWhaVThyVW1HNVluRlZj?oc=5",
@@ -120,13 +93,13 @@
       "source": "وكالة عمون الاخبارية"
     },
     {
-      "title": "بيروت تستنفر أمنياً بالتزامن مع \"يوم الغضب\".. ومفتي لبنان يحذر من الفتنة - اخبار سما الاردن",
-      "description": "بيروت تستنفر أمنياً بالتزامن مع \"يوم الغضب\".. ومفتي لبنان يحذر من الفتنة &nbsp;&nbsp; اخبار سما الاردن",
-      "link": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTE1sZlJ4R3lNV3RfZ0tOd2h0aWxBZjAzWXFqenRMb2o5ZmNmdk92bXpieTN6TFd1aDZwRDhhdGpkUUhYLUk?oc=5",
-      "published": "2026-12-04T08:09:18+00:00",
-      "region": "الأردن",
-      "category": "أخبار عامة",
-      "source": "اخبار سما الاردن"
+      "title": "الحسين إربد يتصدر دوري المحترفين مؤقتا - جفرا نيوز",
+      "description": "الحسين إربد يتصدر دوري المحترفين مؤقتا &nbsp;&nbsp; جفرا نيوز",
+      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5XQnFUSzl3aHZ6U1VlZUlhaEpVMTlFOThHYXBOV3hOTjNDY0RET3lSMHVzSjUxUzhsUmRCNmJPZ0hPR2ZmdWhnVkptdm5vakU?oc=5",
+      "published": "2026-12-04T07:26:44+00:00",
+      "region": "إربد",
+      "category": "رياضة",
+      "source": "جفرا نيوز"
     },
     {
       "title": "«ريمونتادا» الحسين إربد تُحبط مفاجأة جديدة للجزيرة - صحيفة الخليج",
@@ -147,13 +120,58 @@
       "source": "قناة المملكة"
     },
     {
-      "title": "مباراة الجزيرة الأردني ضد الحسين إربد (1-4) – النتيجة النهائية وملخص دوري المحترفين الأردني | All Football - 懂球帝",
-      "description": "مباراة الجزيرة الأردني ضد الحسين إربد (1-4) – النتيجة النهائية وملخص دوري المحترفين الأردني | All Football &nbsp;&nbsp; 懂球帝",
-      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBJVGNDRFAxanBjZDBydWVsVS1DcFlMNXA0MmZjT29wTGFDa3B3TzREQ3RBVm40RUExYVZob2FOUG1ncE5yS2tJTDdkQ2dXc0dZ?oc=5",
-      "published": "2026-12-03T20:35:59+00:00",
+      "title": "أهالي النعيمة يطالبون بمجمـع للباصات وتحسيـن الـــخـــــدمـــــــــــــات - جريدة الدستور",
+      "description": "أهالي النعيمة يطالبون بمجمـع للباصات وتحسيـن الـــخـــــدمـــــــــــــات &nbsp;&nbsp; جريدة الدستور",
+      "link": "https://news.google.com/rss/articles/CBMivgNBVV95cUxNOWJnTHNXR1JsM0xQOUZ4WlpuX3YxSjh5dkN6OTZGRVZjc29UWEhoNXFKTDlpR2RjUkR1VVZRcUtFUUhrdFNFT1AzVHNmRjZuUUxCN0JLMnVrdFYxdUlZZ2pnbEZxMGRJNkVqVDVORjl6SUdkOXhyejhSblZ0WnJfV2RQM2ZxMlVJRmU1azBVazZVeDVHajdUNGpYVjBaZE9rdEQ3ZWhRVGdyRUdnclNaV1BoX1E1NkMzcDdPOHFhYWN6U3pxZy1NNnhsdHBNMlI5SkM0SWlsangtZnctSnJGOFhmamlHWWZzOU1pczV4OEJqejNNVkdxZ3FUN2xoUW9WOHM5ZHBtd3ViOW8tTXFMa19tYWlCMjNRdF8xTHNpbXRYTW02Rms3dTU2WjFnandieWVURndvWUdQNEVqbUkxU096ckw2ZG5TTXRSTEw1TGo0TXdGYVRhLW9NeGl2MXJjZDVaQ0pIOUVoR1ZHQWZUX095NExOVjBYM1RMcjFwcGw0OUJEaHhLc3JQTXAtekxrOFhtbk4xb24wX3YtWHppcTJrQjNEeXI4NVVYTmR3aXp4WWc1M0xwZ0VIR3NzQQ?oc=5",
+      "published": "2026-12-03T21:55:14+00:00",
+      "region": "الأردن",
+      "category": "أخبار عامة",
+      "source": "جريدة الدستور"
+    },
+    {
+      "title": "الحسين اربد يخطف صدارة دوري المحترفين بانتصار ثمين على الجزيرة - الوقائع الإخبارية",
+      "description": "الحسين اربد يخطف صدارة دوري المحترفين بانتصار ثمين على الجزيرة &nbsp;&nbsp; الوقائع الإخبارية",
+      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBwTmZqdzd1T0lTZWhUaVd1UmZUNDFUZ3owMXZHRHkxMjBhTWpJSUotYnItY2ViTmFXOXZOQ1pVN09xcjc3RXhDcFJDRQ?oc=5",
+      "published": "2026-12-03T21:35:08+00:00",
+      "region": "الأردن",
+      "category": "أخبار عامة",
+      "source": "الوقائع الإخبارية"
+    },
+    {
+      "title": "الحسين إربد يقلب الطاولة على الجزيرة بثلاثية ويتصدر الدوري الأردني مؤقتا - السعودية نيوز",
+      "description": "الحسين إربد يقلب الطاولة على الجزيرة بثلاثية ويتصدر الدوري الأردني مؤقتا &nbsp;&nbsp; السعودية نيوز",
+      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNaE9UdmRxeUgyc0pCcG1OOFhJTnJoXzBicUVCdTNwcTZORVBVRXhxdVBDTkRpaXR4MG1LenczUnVxaWxDY0ZWUVByMVloenMwWFdzWmNmMkJJcGpySXZtWk50SlNLOEY2dG9RcUo2b212UmlHQ203TjFVZlV0YU1ob1dUWU5PbUo4VHQ4Rm1sYWdKdDduTHl3R2JvLXcxMFNxQmpFYUxySHd4VGxzLVczb3F1Rk8?oc=5",
+      "published": "2026-12-03T20:57:03+00:00",
       "region": "إربد",
       "category": "رياضة",
-      "source": "懂球帝"
+      "source": "السعودية نيوز"
+    },
+    {
+      "title": "الحسين إربد يقلب تأخره أمام الجزيرة إلى فوز ثلاثي وينفرد بصدارة الدوري - سواليف - والهرج للجميع",
+      "description": "الحسين إربد يقلب تأخره أمام الجزيرة إلى فوز ثلاثي وينفرد بصدارة الدوري &nbsp;&nbsp; سواليف - والهرج للجميع",
+      "link": "https://news.google.com/rss/articles/CBMizAJBVV95cUxOblFBX1dHLW1SS2ZRcWhZRzBjWU1hTDBjME9hU2QwZHdYRWJ5S0JQZ19TdFM4cVR3SVBGRE9ORjVfanFRSXhTOGh2U08xS0hqUXNZa1htZHpKWEhtTWRHMXZ4ZWhUazJ1eVRhd0toVk81ekZRdUlVaTZGamlkRk1fZ0QtckVMRFdjQkktZzVsMkJnWWtsY1ZHY3ZVN2JCaWxGdkFRMVpyaEFYZkxNZEtLQ2F6UEVoSHF2ZWFiNDMzZV9UQm5URUphLTBES2FnSlF6anNFQnRGemFhcm9XMGxyV25lOVYxZENKakVwMjhsNk4xcmtVOXdMY0w2ZG1uWGs3czQxaERmOFJxLVpwdW1VNEN5TkVDSUpGLTNIZlFRM0tHMXdJVVl2aVdkaTdPdktDM2hxRGRpLUhETGY1NVdXOURWVHNLbEY5bHgzbA?oc=5",
+      "published": "2026-12-03T20:39:30+00:00",
+      "region": "إربد",
+      "category": "رياضة",
+      "source": "سواليف - والهرج للجميع"
+    },
+    {
+      "title": "الحسين إربد يتجاوز الجزيرة ويتصدر دوري المحترفين - صحيفة السوسنة الأردنية",
+      "description": "الحسين إربد يتجاوز الجزيرة ويتصدر دوري المحترفين &nbsp;&nbsp; صحيفة السوسنة الأردنية",
+      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE41V0tqSmRJazhUTjdGMU4xTnBoZ3pSYm01UkRtaUNWM0o2YkVHX2xsZjVCVkhlVDA4eGEzekxPLWgxcVFRTXN6Z3UySENGMWQ4THc?oc=5",
+      "published": "2026-12-03T19:41:00+00:00",
+      "region": "إربد",
+      "category": "رياضة",
+      "source": "صحيفة السوسنة الأردنية"
+    },
+    {
+      "title": "الحسين إربد يتجاوز الجزيرة ويتصدر دوري المحترفين مؤقتاً... - جريدة الغد",
+      "description": "الحسين إربد يتجاوز الجزيرة ويتصدر دوري المحترفين مؤقتاً... &nbsp;&nbsp; جريدة الغد",
+      "link": "https://news.google.com/rss/articles/CBMiiwRBVV95cUxOcVVNeVhyd1NwclZGNVg2dm1ubVdNNkh2ZGxDY0FpcDc2OXpOYXVEZXB3STBIOXNQUXMxXzAySl9FaktiSjcyRGFHRHdFRzhyT3pGNktVUWkyNzVTME4ya3dEWE5hc1NvT0l4RGtZQkx3NndCdXRoOVhyY2ZNXzRIc1RCOVJnWEFicVhSN1E3ZFhuenBtWVlSUUo0QkRhOWE3cC1wNmJZVDY4VnktMV9aZjhickpabDZNYkQ0Zkx5UHN4cGxQTlZIS1U1N3h5ZXdHOUo5VjRFMmtXcnpGYXp1SWpBUmRidGxxZ0Q5OXZJeFFTWkpXa082RmVLLUEwMGcydFMwbk00UU9ENE9nT0VwR1dRLUZiRGhPMDI4NC1uV05qMTA0Y3Y4a3RQbC00ZjdHckNXRHg3b0E2Q2xrRy1XNjRfblVmUWpEWF9nOVhuVVlSa1g1LWZVUzg4b1BEbEF2dXRWazZMZlFIdlg5bFk2ZUpodzNCVFAwWFVqUk10RU9kNUNsdWFxa0MyWjZiYlVhdHdTbGhHSnF3cF90dFJDLUwtNklEcDZBb3pZeExNZFFNdTZjbFd3dE1lXzFDVGg5di1GSWJpaXZRVGpHNXY5RFlTYXJWUHd4REVZc0M2di1QOEFyZjZmNXRNczlMLTVyRnRqS1JIUTFaU0FwVTVna0hQMFdEZC1kanJv?oc=5",
+      "published": "2026-12-03T18:45:03+00:00",
+      "region": "إربد",
+      "category": "رياضة",
+      "source": "جريدة الغد"
     },
     {
       "title": "ثأر من «الخماسية» واعتلى الصدارة.. الحسين إربد يقلب الطاولة على الجزيرة بثلاثية مثيرة! - رؤيا الإخباري",
@@ -165,10 +183,19 @@
       "source": "رؤيا الإخباري"
     },
     {
+      "title": "الحسين إربد يقلب تأخره أمام الجزيرة ويفوز بثلاثية في دوري المحترفين - الوقائع الإخبارية",
+      "description": "الحسين إربد يقلب تأخره أمام الجزيرة ويفوز بثلاثية في دوري المحترفين &nbsp;&nbsp; الوقائع الإخبارية",
+      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1rakZ1OGt6eXFhWlNseXdpZ3BCSl9idXdTRG10dDdwTUVGUkdnT2NpcWVNR0tTUi1LNEtTb2RKZFJyVUcybk9ob0UwQQ?oc=5",
+      "published": "2026-12-03T18:20:08+00:00",
+      "region": "إربد",
+      "category": "رياضة",
+      "source": "الوقائع الإخبارية"
+    },
+    {
       "title": "ريمونتادا نارية تمنح الحسين إربد صدارة الدوري الأردني - www.winwin.com",
       "description": "ريمونتادا نارية تمنح الحسين إربد صدارة الدوري الأردني &nbsp;&nbsp; www.winwin.com",
-      "link": "https://news.google.com/rss/articles/CBMi8wNBVV95cUxNekJnNFU3NzBYbUtSd1o0R0VjZHlUVEdkSS14YkFJMzVZaHV0VjY4b1JMS0hZazJLczVEaVRNSTl2ZWQ1dm1FQkh3T29Fa2JERU1SOXRaR01Pbi1CYnB5UDNkTmdReHlBaXNwbUd4TUVKSnE0VVF4d2lKcWVZeVcwR2Z0MlFzeldRdll5dEM1LTJOQ21LQkhMUmFYWFNLMnpLU2hyRkFzZzhzOHhrMi0taUpiQjRydE1fR2xQc0I1Q2NRSEVQSXQyWG15Yzg2M0NRSnhuS1ByV3U0d21iQzFnc2l1R1Nua2toM3dKcmdRaEYxTERPa1gxZllQbzltRnJKVUV2T1o4ZUxzLUpyU0tNbWhRRV9GTVp2N0pPLUxwTk5VSHBWd3BOeU1tT2FxLXZMWFdqM080XzlwZEQ0VnVDVHYzNlU0LUFrbVBaU282VmxnNHF3R2ppaEM0TXctUlhBUFgyMDdZcEtiZDJfSk40aTNjY1lQTVVYM2NtMDR4UzhPX2l1ODF3TV9CM0oxZDhCT1kyMkR5RGtESGY2ZzJGZVZ4eUUzanFRWm9LcDluSUM3UWloeUdiWWFGTnNuaF8tRmhSMjhDWE1xa2lGV3pBZzQ3a2xQMWVKX05tUGt3cHlPSUlRZ19GaEdpNWtXU3BfUWQ4?oc=5",
-      "published": "2026-12-03T18:12:55+00:00",
+      "link": "https://news.google.com/rss/articles/CBMi7gNBVV95cUxPVlUyRmxNeHBFLTFBUDk5V29kYUpudlpsZUJGWmxjYnE0WGZZWGd1MzhlSDFyanF1NVEzNDlNc0tDYk8wa3E3b2lkU0dBcHhnZmtSRTlUVTJzd0l6T3lBUWlEbUNPbFc4RjJUc2t6dkNrR3ZsT3phcGhSeERpbHEtWE5oWmJEZF9EdmJTYks5QThrcGdMWHlrLVZJSlNMSG5wcTY2bUEwSVBPU3JLb1RuWVU5RndoRUNLVGhfamtCY1hsZmR0UVctMVd2MmJySXZ3TDFSVTZXRW0xdEJkODlSRERsVlhFNmJSSFBPNFBnLXllTTJSTkZrZWE5cThqM0V5T291WGVaNjhlTVB6UUZRZmxOY0d1LTRSVzFvXzV2am1faUpmdC1jOEk1OWdFdzBwUGhWMWhLWmZ0ZC1veXdfY3d0aGRNSzF5MEtuMDNZMG9xbjBFellPSkFmUnlDQ1pvWXJ5V3NoRkdvSlNzSXBQbzZtZjlEcS0yX0Z6MU5PSnJtNlFONkZPdm42RzRXd1UyYXF2a0pEN0pENlpHYzd4UHRyOEJYTkluOEFkNHJRTUVGMWF0R2lXa1dQZFRvMDllRXgwMTZHaHBOOVpJaWo4NU1PV0M3M1ZaN0ZaeW9xaFpvNFFZZ25FeVlnS1kxdw?oc=5",
+      "published": "2026-12-03T18:09:15+00:00",
       "region": "إربد",
       "category": "رياضة",
       "source": "www.winwin.com"
@@ -201,24 +228,6 @@
       "source": "365Scores"
     },
     {
-      "title": "توقف مؤقت لخدمات الأحوال المدنية والجوازات في مركز الخدمات الحكومية بفرع المطار الجمعة - قناة المملكة",
-      "description": "توقف مؤقت لخدمات الأحوال المدنية والجوازات في مركز الخدمات الحكومية بفرع المطار الجمعة &nbsp;&nbsp; قناة المملكة",
-      "link": "https://news.google.com/rss/articles/CBMipwVBVV95cUxOdG5rUVBvN2R3d0NsUkV0ZzdWNXNZVzZsYjdjMkxyLXBGczZaakRucXBkOXdqRFhibFdXMGw4V0tuemc0VjlPaEFFUHhGZms0Ym1Pa0t3Ukp4YUVNSXo3d3JFd0FhWFo2RlNKc2VjUnFiT3MtUUdIQjlqeVk0bk5TNm41M25BdkRfMEFPVjhFNDlmQ0lZN1JIejB1djVVaUJBTnBKd2dXQl96bkRZVnhvWms3eTV4c1JySEdIRi1hUTc1SDZwTlF1MFFKdmlNYmxMRUJucWoyRlBhZU14RmJWWHItb3ZrNzM2UnZnNDVXVWplYlFkangwaG5uQzVOc3NVTHVIcGZGQ2xoV2V1N3VURndsT1hPazNUQTJTRE9kN2lCSTU0WWFMcEpRRWtZNExmOGkxUW5LUUNIS3VfWkNwWER3cnU2WXBFSzIwWDFLQTAxd1ZlNEpSb0k1QjBDS3phQ0pmbHUxSzlweUtGTXYxcWp1dUlDaWxjVExFa2NnS1RVbExsNHpPNzFiY1E3R1FLQ1hVb0psS3phRjVtWlhBUkJHbm0yOXJqTE9VNDdwd0c4TC1VYWVhaWdWNGJndW55dGNsZHZTdXE3N0xNYVFGRlpuQTNieTBEcUFxdVo3QXFFcl9hZTJ2bmdOQk5ZZVFxbFBRLXVoTzF6RHZwODZ0WkhEU0hrNEx4a0I5WmhUbGFwRnBoc1IyOW9DSHl5TFJVSXFBMi1QeEtWWXNEblFRTTRQbFl5dHpYM0JJdXlrNi1jSjhJbkFKcnFzYnd5OENRQmEtUkx3R1p2MHE1a1pGY2VGUFZfMTFKU1dOeEh1WDdEaGVSR01sYUI1R2NQcXZvdWxVcThLMTZZNVc4UXFzY3RlQzl6Ulh2YkdEMkpVWkJ0ZzR2RTdN?oc=5",
-      "published": "2026-12-03T14:02:33+00:00",
-      "region": "الأردن",
-      "category": "أخبار عامة",
-      "source": "قناة المملكة"
-    },
-    {
-      "title": "سفيران جديدان للنيجر والموزمبيق في الأردن - وكالة عمون الاخبارية",
-      "description": "سفيران جديدان للنيجر والموزمبيق في الأردن &nbsp;&nbsp; وكالة عمون الاخبارية",
-      "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5QNkt3cDVRVno2ZzhTSUF6cjhvQlNiM3N5d2w5NURFWjhfaEh0a2hVVXkydGd3d2NWcjBaSlFPSnhMeEFXZFRfRTM2XzNGSzBKSG5V?oc=5",
-      "published": "2026-12-03T13:47:11+00:00",
-      "region": "الأردن",
-      "category": "أخبار عامة",
-      "source": "وكالة عمون الاخبارية"
-    },
-    {
       "title": "تشكيل الحسين إربد ضد الجزيرة بالجولة العاشرة من الدوري الأردني 2026/2027 - 365Scores",
       "description": "تشكيل الحسين إربد ضد الجزيرة بالجولة العاشرة من الدوري الأردني 2026/2027 &nbsp;&nbsp; 365Scores",
       "link": "https://news.google.com/rss/articles/CBMi3wJBVV95cUxPZFVuSmlIZVA5VUd2cml4cmxQSlZaWmo3TXN1NE8xMXY0dm9KNGZvd285UlNsNHBtX01oMGFoakU5WlNLaGVmNEYxaW1HQUZmSER3VTY3cFFDRVJtbG00MzJHdFZiVEpqNnhzNDRqbmp0SC1QWXNOSk1TT3dOVzhaN2VrUXVfQ1JfeVcxcFo0YWVQVmprVFRqeElIV3N5bG5YdlRoZGw3R0NjdVY2N2s4a3IyX2YyVXpQNTd6QnRuZWlzUmdqRFpjZWZWQTJUYVB3cmdzR3V0OWU4anNwQUNQNEUxbFhvSndGU3ZkWkU0Yi1PMEdnR2xLMHRqenZ6Y2RJUkRxLXVOQXA2MHVxcmM0eU5WNms4cEVnN2E2b2ZpWFgyWHNZb1hlMV95MFRwaTNtQ0hLUFF1dVNzU2V5c21Gb1RGMFN6UlJNUE5jUGNRM3BVSm5ZaXVLY3FjVDJmdjQ?oc=5",
@@ -226,15 +235,6 @@
       "region": "إربد",
       "category": "رياضة",
       "source": "365Scores"
-    },
-    {
-      "title": "وكالة سرايا : مطالبات نيابية بإلغاء قرار تحميل المواطن شمول عاملي التطبيقات بالضمان - وثيقة - وكالة أنباء سرايا الإخبارية - حرية سقفها السماء",
-      "description": "وكالة سرايا : مطالبات نيابية بإلغاء قرار تحميل المواطن شمول عاملي التطبيقات بالضمان - وثيقة &nbsp;&nbsp; وكالة أنباء سرايا الإخبارية - حرية سقفها السماء",
-      "link": "https://news.google.com/rss/articles/CBMiwgRBVV95cUxPZlBFRmFjUlpBcVN3azVMWllaaUlvZlBzcHZmeEg4d28xX2xhX2o3QXI0ZzJXQlJOZHRUSzVfdmNDQ1hBZ3BxYnd2MkFObVVxNlN6QWUyWVRtWUVSdjlkOGdfN1VoTHJYemw5dmgxUS1yRHZtSmJPWG4tSnlTWDVqLTNQcmxGY2VtejJMR0hSclNGa1RSVF9FTGxCNlBGcllyOEhqQWZfRDNua1JVOVlNa3lyNTR5Tnl3LTloOElvaDUzbmtmWG1MMzh4QlNBbjhyNmNOM240ZWp1cjRHT3RzWVI3TWFMcEFBT2Ewb282Nk04c09xcW1nV3oyNEIxb0hLSEVKNUJSeFV1ZVU2UVZybk9LcUxQb3oySlUzRmdjcTBBNk9qQUxQcHdDYjZ2Sm5iODRQSDRJT19SWHppZWNZOGNaUzRnV2FyQUIzU2YxdmFZMlJ6d3ZfR2ZnRmNGM3V4M09acWdWSUlyVVF4b3lUWXpPR0FoTHBlWjZZM3o0UllFcEJFU2owZ2pnRE50OFk2amtDWWs5a0Nya1B0NFVFRlR1MDlOcWMzVUwyQ0ZMcC1td0RXT1RxOHV3OFZvc2NQVHFDN19oQ2JYTG1Va01PWmxzbHFZRVRPbTJDQ0R0SWt3TDcyWVUzSUhidkVicjEwMHBwVnFZdDM3NG5zZmNCS0wtalhqalRsOGx2eGI3VVNDVzdqNWdGb3FKM0RjUFJMdnhXOWluWFFrbkpDMU1pckxzN24tOVNWMGNhY194ZVdsUQ?oc=5",
-      "published": "2026-12-03T13:36:32+00:00",
-      "region": "الأردن",
-      "category": "أخبار عامة",
-      "source": "وكالة أنباء سرايا الإخبارية - حرية سقفها السماء"
     },
     {
       "title": "موعد مباراة الجزيرة ضد الحسين إربد في الدوري الأردني 2026/2027 - 365Scores",
@@ -246,15 +246,6 @@
       "source": "365Scores"
     },
     {
-      "title": "نقلة نوعية في حقوق الاشخاص ذوي الاعاقة بالاردن وسط دعوات دولية لحمايتهم في مناطق النزاع - الوقائع الإخبارية",
-      "description": "نقلة نوعية في حقوق الاشخاص ذوي الاعاقة بالاردن وسط دعوات دولية لحمايتهم في مناطق النزاع &nbsp;&nbsp; الوقائع الإخبارية",
-      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE8wbU1CbVV4OUdxNnVacE5reTFUUDJ4bFJuMGc1aGFBRGY5aXpWWHFZWC1uZTZaUnVSMVFJM1VJT0RvY3dtNWo2aDZKOA?oc=5",
-      "published": "2026-12-03T09:01:36+00:00",
-      "region": "الأردن",
-      "category": "أخبار عامة",
-      "source": "الوقائع الإخبارية"
-    },
-    {
       "title": "الفيصلي والوحدات في مواجهة مرتقبة غدا بدوري المحترفين - جريدة الدستور",
       "description": "الفيصلي والوحدات في مواجهة مرتقبة غدا بدوري المحترفين &nbsp;&nbsp; جريدة الدستور",
       "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9RZEhtYTNEU0VTQzlVczZ6NzQ0M3VwVU0xTkEya29ERXNla2ozOTEySkNDVVI0MUJlWE1najhWSFlONnk4NXJnaXp1bnBIc29Jdkx5Tw?oc=5",
@@ -264,31 +255,22 @@
       "source": "جريدة الدستور"
     },
     {
-      "title": "يوم وظيفي في إربد لتشغيل ذوي الإعاقة غدا الأربعاء - وكالة الانباء الاردنية",
-      "description": "يوم وظيفي في إربد لتشغيل ذوي الإعاقة غدا الأربعاء &nbsp;&nbsp; وكالة الانباء الاردنية",
-      "link": "https://news.google.com/rss/articles/CBMiqANBVV95cUxOT1BvYWRuRDRVUTFrMktuVXMyX0x1OTZEbE82QWpaSnBSVkdHdGtjSHgweXIzUTdlVUdNZVJ4QmxBU1JwYmFVODRnWnZFcDNRbHE3THYzdFVuMUMteDBUdG40a2NCR2JwdlB0QkIxaTI5Z2xNQkFyaWs4cmtIN2ZEY19HcU1fWlkwTEd3OHdPUm5WRVBBdnJPWWs4YW9oY3V3MHVUNl9tNnlHb2l6U2JmTkZuRHJpd09xYzEta1JZQzZuWnBZaUc4MEdSSERXV3NEeXFyMENFZnIyclBIQ25vUmNYT3k4MGxnZ3RqM2JTdXF2T016NjhGT0hUdEdmRkQ0MlhYRVVKUkNJUmJUVTl6M1JJbWdHd3VvOF9pNDcxT1RycndHam1jNmgwMFdSMHViVjJOTWc3SUJrSkVQNG9aX3pyQmlBNUhtaFZlT3ctRWk4RElEUTJCUUsxX2pJOE5yTkl1SGt2SENUOEhBblF3bVAyem5VaXVzZmhRbTlEVmZIRGJabkVWTm9tblREZnBQWk1JMk4wbUFxdllFa1lyVG9xN2FlM2ta?oc=5",
-      "published": "2026-12-03T08:27:39+00:00",
-      "region": "إربد",
-      "category": "أخبار عامة",
-      "source": "وكالة الانباء الاردنية"
-    },
-    {
-      "title": "الطراونة: آلاف الأطباء يواجهون البطالة.. والقبول الجامعي غير المنضبط يهدد كفاءة الطبيب الأردني - jo24.net",
-      "description": "الطراونة: آلاف الأطباء يواجهون البطالة.. والقبول الجامعي غير المنضبط يهدد كفاءة الطبيب الأردني &nbsp;&nbsp; jo24.net",
-      "link": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE9RQ0VFWjFDUmFOaTFnMG5ldEd4azFpZC10SzRVZ2o3ZVJtMklMckJfMkI3M2dBRHFXX2ExbDlWVFlQdlFpRXc?oc=5",
-      "published": "2026-12-03T07:14:19+00:00",
+      "title": "العربي والحسين يلاقيان السلط والجزيرة اليوم في دوري المحترفين - jo24.net",
+      "description": "العربي والحسين يلاقيان السلط والجزيرة اليوم في دوري المحترفين &nbsp;&nbsp; jo24.net",
+      "link": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE44UGJCeW9DYWlCVkJfRC1jSGdMVHE3MVhJN1A0TnA0ZVIxX3pIZGZVVHJLVGF5cVZjRk9hM2tveEpCR3ZNQXc?oc=5",
+      "published": "2026-12-03T07:33:58+00:00",
       "region": "الأردن",
-      "category": "اقتصاد",
+      "category": "أخبار عامة",
       "source": "jo24.net"
     },
     {
-      "title": "في اليوم العالمي للأشخاص ذوي الإعاقة.. الأردن يعزز الحقوق ويوسع فرص الدمج والمشاركة - قناة المملكة",
-      "description": "في اليوم العالمي للأشخاص ذوي الإعاقة.. الأردن يعزز الحقوق ويوسع فرص الدمج والمشاركة &nbsp;&nbsp; قناة المملكة",
-      "link": "https://news.google.com/rss/articles/CBMi_wRBVV95cUxOcVE2R2x1SVlBdVRfenhZS3Y1Zm9kOFVkbUZwMGlNR2xqNUJpUko0dV9yazZjYlNlOFZRbGsyWmJ1RXFlbmc3dGNaMnl1Y2xyMnMxS1JmNzAyMWxkazhzLWlfOENGUUoyeWc3OGxMZlpZVTlaZU9vNWhUekotNU41ZGIzOGNOT0ZPRjBWM2VmVmRkam9XajJwcWYySy03WnpSZWo4NW5vMG1LbGxNSUZuN3JjWTQ3OU9DMHMtMWRtbTFGRlQ0Uk5qRnpjaGZRMTh6eVlGVVhXazZ5MEJsVExveHdTYzNGdzg0SUtKOExDSU5VMkYwWVYwWTRKQ0FURS1IZkVSV2JrRkNCaURDdlE2eXRieXNTMTJab2hiS2RfMHlFQTZ2c2ZhYm1PWXBQQ2lKTHpWNTBON0h2cUhDVzNjZlNKMTNxX1otN0JFSmFvNWhZbkdHVkJKcXQ2U3ljRGstdnhBV2JIbnZlTGxvc2xkVWtwYzFrWHJRbFpyREQzZkJsQXZCNHVfUndJX3ExVWduYVlFc29NdDVxcnVWeDMzeDJ4N3JhTDlRNUhBRzJBczUyUUNYNVg4ak52V3hhODl6WG5mYzNySE5qeXozV3lzcUN4RlRxX0lHSW0wX0RoYUQ2bGVUNlF5Ylp0N1VSRmpXNmNlb1I5Xzh0clh0SGtLSkZPSHhTdkRESnFieDhLdFQ4SU1qV051V0hKaUxWZW9OSXkxOFhsRnZBckdkN0lTS21CQ1NoLXFTUlRlM1hqcU0xNXJTeTBLdUdzeFo0azZRVDRTbXRLS1lDbTB1YTF0NFNWZUFQdjA5SVdOd3BUcGswNlVNc2hXeFA2SHRZRXM?oc=5",
-      "published": "2026-12-03T05:14:28+00:00",
+      "title": "مواجهتان في الجولة العاشرة لدوري المحترفين اليوم.. والحسين يواجه الجزيرة - الوقائع الإخبارية",
+      "description": "مواجهتان في الجولة العاشرة لدوري المحترفين اليوم.. والحسين يواجه الجزيرة &nbsp;&nbsp; الوقائع الإخبارية",
+      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE42bmhNM19iZ1pLQ3dyU3lOc1NISzl4NHRQRGItQnFpRWVZYWJJTnhITlhSdnh1cXpGU05uVGVubkdsRHI5blBxMy00TQ?oc=5",
+      "published": "2026-12-03T06:15:07+00:00",
       "region": "الأردن",
       "category": "أخبار عامة",
-      "source": "قناة المملكة"
+      "source": "الوقائع الإخبارية"
     },
     {
       "title": "برنامج \"أردننا جنة\" ينعش السياحة ويدعم المنشآت السياحية بمادبا - وكالة الانباء الاردنية",
@@ -297,33 +279,6 @@
       "published": "2026-12-03T04:56:18+00:00",
       "region": "الأردن",
       "category": "سياحة",
-      "source": "وكالة الانباء الاردنية"
-    },
-    {
-      "title": "الحسين يفوز على البقعة بدوري المحترفين - قناة المملكة",
-      "description": "الحسين يفوز على البقعة بدوري المحترفين &nbsp;&nbsp; قناة المملكة",
-      "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5yTjJhQ3UzUVlwenE5cGRydGhuelJud0xhQXVvTFExSjNvcjhRZU9zQzh3eTNRX3pHa0RpVVhEejBFRkgzNUhXZlVDTFQ?oc=5",
-      "published": "2026-12-03T03:29:00+00:00",
-      "region": "الأردن",
-      "category": "أخبار عامة",
-      "source": "قناة المملكة"
-    },
-    {
-      "title": "\"الحسين إربد\" يصل لمسقط استعدادا لمواجهة \"السيب\" ببطولة دوري أبطال آسيا 2 - وكالة الانباء الاردنية",
-      "description": "\"الحسين إربد\" يصل لمسقط استعدادا لمواجهة \"السيب\" ببطولة دوري أبطال آسيا 2 &nbsp;&nbsp; وكالة الانباء الاردنية",
-      "link": "https://news.google.com/rss/articles/CBMizwRBVV95cUxPdGw2OTNMVkdHVVdhLU16VElSaFpNVC1BU181VGN2UVFsMUtfNlZhZ2ZkN2YxUXhwVEk5NWxwcURnRVJRZDdjbTJsZ2xLVXQ0Rk5vWWpVTDdlNEt1WXZTd1dVUnRfN3JlYnFESTlFNzFZQVFJWTdUVWNUMUpRMTV4YnVOdk1IOHBGVFEwdDRNX3ozejROSF9JYWNLcjdqWmV3MjR2eUJNWEp1VkRySllrTWxIejJkN2JNNE1qYndPaDh2WGJYd0k3LXBQNm9vVmVPeFQzbWM2M3kwWUd3STdJdEh0Um1RSVZINVRaQmU4T2hrNmNpS2JIU1lVVm9taUF3N0xETEJlT3EybW5rWHRFclpWRXNwd1JsOUM0VnBVblJ6SVFlTkNMSm9EcmtNaU5wazlTM0YtaUZVUGNWUHFzTzhibVdvU1UxOFFRQm0tc3lMZ0RXdnpqWlBIYmNpYVhwVWg3dGdDVlpybFNWdUR5TjAxYXRzSFBBSzZYazRKd0dTcFNoeTU1bWk2cmJsUXJXRDhMZjk2VTF1ZHRZaWJwUWRIa3Q3T0RzV05aZVpnQ2VZRDI4NEY4a01lLW40R0pyYjJXZHRCVENiR2Joc2p0TTJJa3MxVUd0TkxTOWNNa3E0b1E5YVZaM21pVzY2RjFRWGVld1FXWGlGMmoySXh6MEIzdlQ0SjNTTDJUVGxMR3R1S1ZUTEg2RkRmOTFwTDNZVHZtS2VseXJuQUtJSlFDMEpua0l3UldCU0dOTVl4WUpoZGV6UWJGNEJXVHRfTW8?oc=5",
-      "published": "2026-12-03T02:25:30+00:00",
-      "region": "إربد",
-      "category": "رياضة",
-      "source": "وكالة الانباء الاردنية"
-    },
-    {
-      "title": "الحسين إربد يفوز على دوقرة في دوري المحترفين - وكالة الانباء الاردنية",
-      "description": "الحسين إربد يفوز على دوقرة في دوري المحترفين &nbsp;&nbsp; وكالة الانباء الاردنية",
-      "link": "https://news.google.com/rss/articles/CBMiiANBVV95cUxOZXJfcTdobURYUVR1TWxQd3JMUWgzbklwN1hVLVNzc0l3TG1aRFptZ3hKVUZrRVZXZlphV0tQRS1EQmlSWXRxMnU1d0JCcDNTS0MyYUxfbkR0c09ZWU5qclpxYWh4b2dDR29IRFRrckpPaENwUzdQS3pkcGl2dHg3NnBLZVZ6Qjk1anF4TjIwNnJEc3hVNEhJRHdrVG9JZGlXVGxhT1NhQ09QcEI4UVJtOFNnYzlvOXh1bGE0SnZlMzlYdWtpTE16UkotR3pqSktPX2hXSUlZazRILU4wcWNEYm1lUjJ1ZjhNYTFadzhQcHFPZy0zNWhZYVdfZko0YWZKRjhoeGF1VkJaTmRxTER5TjV6cWtidWdWMHBIRFBPZnlVRUs5RE5Wc3hucW41LTNxaUVfX0dmb1VabUdqcTNPYUgtY1NjTFZxbUV1NXBaZlRlTWxCUmI0Q2UzRVQwVWtaa3FrbmZpcVhFWkZ3VVpLbWVCaklvTnBDa0ljUng1YXRKTE1jMlkyaQ?oc=5",
-      "published": "2026-12-03T00:46:21+00:00",
-      "region": "إربد",
-      "category": "رياضة",
       "source": "وكالة الانباء الاردنية"
     },
     {
@@ -345,15 +300,6 @@
       "source": "وكالة عمون الاخبارية"
     },
     {
-      "title": "رمز لحق العودة وغيابها يُـضاعف أعباء المملكة - جريدة الدستور",
-      "description": "رمز لحق العودة وغيابها يُـضاعف أعباء المملكة &nbsp;&nbsp; جريدة الدستور",
-      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE94Q2pXajEtS0hrLWZTWjhiZGtxWWtQUzlrajc5M3V3dVF3TFZNSE4wZ2F3TkVRRWJYU2xaT0UwMURZaXcyUHBmY3pYa3lzVFQ0b19tNw?oc=5",
-      "published": "2026-12-02T22:15:08+00:00",
-      "region": "الأردن",
-      "category": "أخبار عامة",
-      "source": "جريدة الدستور"
-    },
-    {
       "title": "جامعتا اليرموك وتيشك الدولية تنظمان مؤتمرا حول تقارب العلوم - وكالة الانباء الاردنية",
       "description": "جامعتا اليرموك وتيشك الدولية تنظمان مؤتمرا حول تقارب العلوم &nbsp;&nbsp; وكالة الانباء الاردنية",
       "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFAzbGZfVURTYjZqWUJBeUZkVFdCS1NWclZseGp3bE1Qckc2Umh5bU1NRHRTMHlTdmVpYVZpQTV0VzlhZ2l3ME1QUDdvb0ZmYjBmNGlMUHlUbEZLZnkyOUhxajlTR0dQSXY4MDJjc3Z3?oc=5",
@@ -370,42 +316,6 @@
       "region": "الأردن",
       "category": "أخبار عامة",
       "source": "وكالة الانباء الاردنية"
-    },
-    {
-      "title": "الحسين إربد يفوز على العربي برباعية في دوري المحترفين - وكالة الانباء الاردنية",
-      "description": "الحسين إربد يفوز على العربي برباعية في دوري المحترفين &nbsp;&nbsp; وكالة الانباء الاردنية",
-      "link": "https://news.google.com/rss/articles/CBMizgNBVV95cUxOSEtlcUk3Z2VFNUxmWU5vS3pDU09RaTk3X2ptb3FPWHZGSllrWENmQkxJYnFmUGZwUXViZnlOSVRfR19TOTZXNHhnMlc0d0doMzRyZVlNd2k5OGp0dGlJeUtrSlIyLWZZNlctVFFpdTZiRTFId3dTSjZ1QUhQSXhKcWFXOG5DQnpmTVpqNUIwUjFFU3dGdTNLbGtYMFhxR3RlM0tfUllOTWU3X1RjNVhPamx6eWY4Q1d2MEFzdlY2cXFhWFZVa2FBYkNRTDhETzVsTnRrdkpSSlJoSzMwbFltLTNrRHl2aWJRWU9TSW5XaTZqam1XNFBBTEZkcnVTcDN2V3d0V09VbWtkaG1wM1JqeEpuMWxCRWRFel9uc25VbUJZbkJrekltT1pXUlpLbmJxbWNzenM0ekhfc0ZHUG5Ia3FOaEV6OUloMjBfZHVOajZnZGw4U0p4a21KRXdLZmVtWTU4bEZxQjNRbVVDMmxCS0RKWFY1anpGQ3ZnUTRtUW85RDZpYmVfRU1DRU5VUDVZckg2ODUySm8wMDUxZ2NidVJPcDdsaFQ1dkdmREZqdFpUcVQxQ243NWl4R0NsN2ZKMmg5MVRrczZNOVdRcFE?oc=5",
-      "published": "2026-12-02T20:44:15+00:00",
-      "region": "إربد",
-      "category": "رياضة",
-      "source": "وكالة الانباء الاردنية"
-    },
-    {
-      "title": "مجلس الخدمات وبلديات إربد تواصل حملات النظافة وتأهيل الطرق - وكالة الانباء الاردنية",
-      "description": "مجلس الخدمات وبلديات إربد تواصل حملات النظافة وتأهيل الطرق &nbsp;&nbsp; وكالة الانباء الاردنية",
-      "link": "https://news.google.com/rss/articles/CBMi9wNBVV95cUxOUXByN3dlenBtdGItLU5vSi1aRjFHTXltakQ1VEhtTGJuQl9vOUdCeEo3bk1iVjJTNVdybTZYaEJfd0NLbE9yenFzeXdueDROdXg1eWw5WnczYXNaZkJmU3poSHZwWllGTEJIWk1pM1FlcG5TOUdueWFBQTdpczdKSERGTjFkNHM5TmFkZzBRdEdpekluTldzTUpLZjhNTEJNOFNnd0dYMlBpSUJZWU9Fekt6bF9OQnA5T2M0bjhiYlY0RGJ1WFUzTUZWdTVUNlNpUWdpUjZIUnptQzg3di14bERBZktoZ1lkM0MzTjRla1UtYmM2NjZwMFFrVzVvZFBkQXF2T3RQTm5zQ1V6S3NnejItc1E0R3ZxWG1pdVNRb2VuRU9DaWZ3SVBXY2NoLTNWcmRWeWxKa1I1YlZuZWFpREdDOGJWRVg0bEZScTF5VGN2TzRoeHVFS3VSd1BZbDNxWHpwX1ZTeU5PQVpDd1hfVVkyUmhEeHRoUDh5S3NyeTlBZkJlamdFYUZvWkZ2OGNnUjIzbVdfNl82WmVncS02QkhmMURabl90QzRhZzEtVWViZk1ad0NLZkE0X2hkWmZ5ZldKUmJFUlB1UnRrNHhFaVFRMGlmRDU4MzBJU2ZfaXB3QWxJZFhaOWl1MUNYMEtmVDlfVzNOaw?oc=5",
-      "published": "2026-12-02T20:08:15+00:00",
-      "region": "إربد",
-      "category": "أخبار عامة",
-      "source": "وكالة الانباء الاردنية"
-    },
-    {
-      "title": "طاقة شبابية في خدمة المجتمع.. بصمة تطوعية مميزة لهيئة شباب كلنا الأردن في مأدبا . - صراحة نيوز",
-      "description": "طاقة شبابية في خدمة المجتمع.. بصمة تطوعية مميزة لهيئة شباب كلنا الأردن في مأدبا . &nbsp;&nbsp; صراحة نيوز",
-      "link": "https://news.google.com/rss/articles/CBMi1AJBVV95cUxQZHA3a1J2cTh2NGgzalUzSEFuQ2FSTTljcTZmYU1NOWM5Mm9hTjM5eHZ2WkpRdG1xcEJyMElURDN4OUFhQlhiY29aa0pWX2dpZnM2QXFkU3J4M3hUTWJLMzlZYUFZYUZCWXJTQ28wUUUtOG50amQtUUItcmhOd2hJREwyeFR4NUQwSzBDUUs2emgwRUJ1aWtlMFEzVFB5ZE1RRzVPdUJiZUwzMFlsQXBvMWhDLXR3T0xFcWtHTlpqUVJDNV9IeTZYZWtJZzVpaWtJWWNvd2pkYmR6UDUtY1gzSzc5dXI4bVNXZ004MzZzZG0zOXBDdkM4SXJEV0c1NWQyS21TekdZX2hFNkZON0tISXZJWWhkYnZqU2p3Z0pqa25uQ0JtckE0TjQzWnJZNWhfbS1KQjlhZ2FpVFZ5X3hZTWthQjR0aFpoaUZPcVRBWlM4RkR0?oc=5",
-      "published": "2026-12-02T18:47:44+00:00",
-      "region": "الأردن",
-      "category": "مجتمع",
-      "source": "صراحة نيوز"
-    },
-    {
-      "title": "الجامعة العربية تؤكد تمسّكها بولاية \"الأونروا\" - زاد الاردن الاخباري",
-      "description": "الجامعة العربية تؤكد تمسّكها بولاية \"الأونروا\" &nbsp;&nbsp; زاد الاردن الاخباري",
-      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5zenJ3dXFfcGFVandBV3BsNm9mOUhKSkwtTko4NGlqeEppdXhyUUktXzVyZUVndXEtZnJieUNBbnBOb21pWE5vb2VHVEY1WmRKSi1OTzhBSmRQVmZna2t4SGpiN3JGdk1GaUE?oc=5",
-      "published": "2026-12-02T18:39:25+00:00",
-      "region": "الأردن",
-      "category": "مجتمع",
-      "source": "زاد الاردن الاخباري"
     },
     {
       "title": "الحسين إربد يتطلع لرد الاعتبار أمام الجزيرة.. والسلط والعربي يبحثان عن تعزيز موقعهما - جريدة الغد",
@@ -435,31 +345,13 @@
       "source": "وكالة الانباء الاردنية"
     },
     {
-      "title": "صراع رباعي مشتعل على صدارة الدوري الأردني للمحترفين - شبكة تواصل الإخبارية",
-      "description": "صراع رباعي مشتعل على صدارة الدوري الأردني للمحترفين &nbsp;&nbsp; شبكة تواصل الإخبارية",
-      "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBabFdBLVM0YVMwOEdfVDJpVHpaaUotcURUT1I4QzFGVWVKamVQa0lFWlFvYTZ3STZZM24zcDRRdnQ3R0IzN19LY1l0S1BFLXU1Nkw4?oc=5",
-      "published": "2026-12-02T15:45:45+00:00",
-      "region": "الأردن",
-      "category": "رياضة",
-      "source": "شبكة تواصل الإخبارية"
-    },
-    {
-      "title": "الحسين إربد يتعادل مع الشرطة العراقي في دوري أبطال آسيا - وكالة الانباء الاردنية",
-      "description": "الحسين إربد يتعادل مع الشرطة العراقي في دوري أبطال آسيا &nbsp;&nbsp; وكالة الانباء الاردنية",
-      "link": "https://news.google.com/rss/articles/CBMi3gNBVV95cUxOOGN4Q1g4bk9XWUlraG5XYXowRHJZSS02QXhpQXhubWZMdkFhbEdZVHVKV3lhU2tTLUFIdGl2cUNpZ2pyZVduVkxMRmhuVTEtTE5US0VBQURMMW1uUlhjcXJaZkM1Z25KS1o5b09WbUhIYTFuX1JHSkd3d0VRRk1fZ3hRV1liRHVtM05XRTJsSUQxZDRmbXZFNk5xNjlINGthck5CTGotR2F2RU1kRGk1NTVfcGFDbS1HYUhiSGhFUUR2WnFjcXBYVXVWa29mVzFPYk00TnJfZFJlRUQxMzRVVDFzYjYzeGxtYTBlYkU2c2hYSTRuQWkwbURHTzBoXzNxdnpPSXBoVUNTcFRuVl9zUmhXRXNKOGdPVzJsdmxWZU11OE9GTVZRQWpMWnVoQ3l5R0ZTQ2NRcGxOM29rRGU5SFI1VzR5TFIxaFNnWVB6UzNQUU9UbWROLTRaNWs3b25zM2pDYmZmNGZoZHlNcWE5eW1QeWVnYjEzRUNOTmJYT2NwRElOa2k4YmprZ1IwLUhVMU9OLVgwREFIdlB5RjZENWdEWkVZck1xUldCS05VN1YzZ0NEYmFYQVFsNW1PLUJRU2U3SXpwMlBrWC1EYmlUWEs3NXBfRVhYdUI5Smp3?oc=5",
-      "published": "2026-12-02T14:26:15+00:00",
+      "title": "بلدية إربد تطرح عطاء لتأهيل محطتي تقبل والشاحنات بمليون دينار - وكالة عمون الاخبارية",
+      "description": "بلدية إربد تطرح عطاء لتأهيل محطتي تقبل والشاحنات بمليون دينار &nbsp;&nbsp; وكالة عمون الاخبارية",
+      "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBTbzd0UjhRQ1h1X3J1VXAyYi1qbW9aVTdQaU54YVdnZXY2aE5zbTQxcE1QVDNNNEFBM3BDalF4cnNlN1M3TlQ2WHZ2Mi1PMHIxUDVj?oc=5",
+      "published": "2026-12-02T14:30:09+00:00",
       "region": "إربد",
-      "category": "رياضة",
-      "source": "وكالة الانباء الاردنية"
-    },
-    {
-      "title": "د. زيد إحسان الخوالدة يكتب: الأردن صانع أدوار .. لا أسير جغرافيا! | كُتاب سرايا | وكالة أنباء سرايا الإخبارية - حرية سقفها السماء - وكالة أنباء سرايا الإخبارية - حرية سقفها السماء",
-      "description": "د. زيد إحسان الخوالدة يكتب: الأردن صانع أدوار .. لا أسير جغرافيا! | كُتاب سرايا | وكالة أنباء سرايا الإخبارية - حرية سقفها السماء &nbsp;&nbsp; وكالة أنباء سرايا الإخبارية - حرية سقفها السماء",
-      "link": "https://news.google.com/rss/articles/CBMigANBVV95cUxPY2VNWi1lTG1rX1lhVEdDTWx3RDZLMDFmOVVQZXVNLTlCTDlaVTY3ZVRJR1FzQ2RfUTliQ29RTUFSN3FtZzhlbkVRX0c3MFlrTGhFc2gySXc2TU9BMWtmcFVGRkVlUmlTSEwta2RjRExUWFViSTdrbE9ydEJjMzhNS2I2ZFRGZXBRRW5xdXpWWXJWVjNxWi1VbjYxTzNuYzhaQy1JVG9DdG1iTEhETmRBRFVReUFBelQ1MzloRjYxelNpa1c2TktxVXgtQWQtTTY2VXdXNTBSMUNGWUV6QTg4QkhUS1lFNW55Z3FOZmxSSlRLZmpVcG45MjhhbnRIeVFyaExKS0RTcnl2NFpEQ1hhb2Z0NDdUMmdidXZNTE5ELUEySHd1RFRCdU5CZlpEamVRZE1uZWtEeDM3WjlZb3BqYWZPcWM3V2VfZlRIYnlFVWhiZXlLbnFsUmVlOGdFRHpENmV3SXNIV19mLWxOeUhxUVpnTkttSHVRQnU0ZU42VmM?oc=5",
-      "published": "2026-12-02T14:14:00+00:00",
-      "region": "الأردن",
       "category": "أخبار عامة",
-      "source": "وكالة أنباء سرايا الإخبارية - حرية سقفها السماء"
+      "source": "وكالة عمون الاخبارية"
     },
     {
       "title": "الأردن يستعد لحدث رياضي دولي بارز يجمع الفنون القتالية بالمواقع التاريخية والسياحية - وكالة الانباء الاردنية",
@@ -480,15 +372,6 @@
       "source": "وكالة عمون الاخبارية"
     },
     {
-      "title": "الأردن يحقق إنجازات تشريعية ومؤسسية لتعزيز حقوق الأشخاص ذوي الإعاقة - أخبار حياة",
-      "description": "الأردن يحقق إنجازات تشريعية ومؤسسية لتعزيز حقوق الأشخاص ذوي الإعاقة &nbsp;&nbsp; أخبار حياة",
-      "link": "https://news.google.com/rss/articles/CBMizgJBVV95cUxNNkt1VUtCZmlvVUVuYVh5YWhXQTNudV9jZm9mUUtCLVdONU5NSHdSTjB6UjFfc09IX0k4R1E4TkVfSTFtNHJzdTlGNzhzb001T0h4RTJqc3BEb3pfbDR4WjZKV0ItcTlvcl9WaEZzcmplWE9TVGhSRmJnT2tHQmVOTC13S3ZBQW44RDVBd3ZXWmVLZ1J3OHE0QXZZTW93VzA3Q0FsUjdVbUdrdFdxQWt6NnlKYlVuT0VxTlZwbUtGejlXbFVmNnJuYXphWTJidUtDZXVPdXhaVWJOeUpndFFtbUJReEktaWN6eFpRWjYyVlVVbHVQYnR5Tk80WF9qa1ZpWldxZVdXNjVSVkFUdVdzYkx2akh6SGtqRHZrQ3FXbVhLQWsta0g0a2N3R1JJNHZUNEdjVHB5RlE0bkhaR3NqNkQtckYwXzJaUGdqRE5R?oc=5",
-      "published": "2026-12-02T10:16:15+00:00",
-      "region": "الأردن",
-      "category": "أخبار عامة",
-      "source": "أخبار حياة"
-    },
-    {
       "title": "أمسية تجمع نخبة من الشخصيات الوطنية والبرلمانية والوجهاء - وكالة عمون الاخبارية",
       "description": "أمسية تجمع نخبة من الشخصيات الوطنية والبرلمانية والوجهاء &nbsp;&nbsp; وكالة عمون الاخبارية",
       "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5pZHN6M09vVmJRTlQ4aWdQSm5DQVZ4YWY3OXFydlQ3RW50WDM3MS1mRTNaUEQ3MUhRcnIzQUdXZnVCd1Vpdy0zbE9FbUJVbGJjMjlN?oc=5",
@@ -498,13 +381,22 @@
       "source": "وكالة عمون الاخبارية"
     },
     {
-      "title": "الحسين إربد يؤكد جاهزيته لمواجهة الشرطة العراقي في دوري أبطال آسيا 2 - وكالة الانباء الاردنية",
-      "description": "الحسين إربد يؤكد جاهزيته لمواجهة الشرطة العراقي في دوري أبطال آسيا 2 &nbsp;&nbsp; وكالة الانباء الاردنية",
-      "link": "https://news.google.com/rss/articles/CBMirwRBVV95cUxOUEp6bVJ4dFdvSDFrSU9pYWh4LXluVXhKMk44Vi1HWWxQbUtvT2g1LXhUUjZUdEtrRjNqU0dmTml2SGJrc3NqR3BmTnc0S09PS3N2R3Vxc0JwRVJGTlZhZDAtUGhUb0Fnei1Cb0VkLVFBcTRiRV9QNlpfU2g3UWNXMGdJbURURFZmSzFtNWV5d0t6N0ZTSzYtRTNmOGxHSjB4QlYtTWRxcGNCS21idlZYWXRPU2dlRlpCY2VPLVl5ekVhUjRUclFKX3dadVZDdUxTNWdVTnFNUHVseXpwMnplcUp3ejlWVHR6ZDB5dTFhUUxqNlhLZlF0V2ZTeVBUTnRBcU5GbUd5YV9TNE16YnE0REN1eTVRdFB2LUwwU1ZGZ1BWM0RaM2NEa2hlUEIzemhnQ2p3d2dGNTBfbnBPUGZ2V01FZnd2Z2RHZWdlb044WFRXZGhzdTZTY1B5OVFheFZxSElmem1Na2dhTDNSLTdOcjl5bUFZbFdvRWYybzlTbEpRZDdCZ1B1eG9iUjIwNU1oLUkwSEdiSEw4LXpOMnI5MGdlWmFWQmR6dk5tVXJnTU9PVXBXV1lIaURqYXpmRTB5cnZBbHM4bnVfLWc3Zm9sY294eVFRNkRiYU5KYnlzdHZ3bjVmcUVsMGZxaXNNTU9fSlc2UjRCRk9abmRpSWRwa0xCMkpWanhYX0NXSFhtR3V3Ulc3WVRvOVhwdmxnTEo2VG4xbkFCdU1KNXJiMWJj?oc=5",
-      "published": "2026-12-02T07:32:57+00:00",
+      "title": "جلسة تعريفية بجائزة الحسين بن عبدالله الثاني للعمل التطوعي في الرمثا - وكالة الانباء الاردنية",
+      "description": "جلسة تعريفية بجائزة الحسين بن عبدالله الثاني للعمل التطوعي في الرمثا &nbsp;&nbsp; وكالة الانباء الاردنية",
+      "link": "https://news.google.com/rss/articles/CBMisgRBVV95cUxPVWJ1NFVPS1pvN0VDN25na1JLcHhfTXpIcTZ3aWJzMU1mSHlxMGJXRmhuLXkwX0M1UWJwQndhV2tPY2pVRmZBMl9rV21odUczWkZaVVlkcXZKb1NjeVdFYkE1amRGdDNVNi1zLVN3eElFdVlydWxvUUJKZlFtNmpzc3prQVpQQTY5RXJSSWVvZzl6NlhGSEFrRUV3Y0dYYlVzci04UWJ2aTVqU1AzeEM2Wk9CWm0zTzhKSWVMbEhjWF9fYU5fbFNTYlRsRERQSTZCekUzZnc1bmU0cnh2X1RMQXlHUU05aU9SSi1lc0Z0SnczelI3WWJhWTRNQnRncVBsRVB4UnlGOGtjSUZlSGlGaDVoaVREODdiMzdYYXpaNm9rRUdaR3RzRzFxTXhhVXg4Sy1sMU1mSWE0cEd2OHZvUHRvd09XQlFfc0xVdllwcnBScVRSdnVjWm5wb3pYeUx0cVBtMGVTUWh0Tl9OTzF2TmNPbk5hTVUwSzJTV0hUNHBxQlY4RU9QdTd4eHhqLW9RNGdTaFZIRERlRGZ0QmlXN3pCT29QTEIzRDY2WWpWbXZSUEctUjRTOFhhRGJhWG5mM0RpUGJtMFZmUEZyZGVjc3FNdFplWnBub04yTU9nZkRacUFlaXA2a0YtRVpxQkJKaHcwUmgzUnBqN0tMQjVNRDZKV3Vxa2FiZVpGdm8yd3JjNzFsd0tXS2V0cDFySk85MHBHekVfVExTcFhqZEFvcV9R?oc=5",
+      "published": "2026-12-02T07:59:17+00:00",
       "region": "إربد",
-      "category": "رياضة",
+      "category": "أخبار عامة",
       "source": "وكالة الانباء الاردنية"
+    },
+    {
+      "title": "الأردن المطلوب .. حكومة سياسات؟! - زاد الاردن الاخباري",
+      "description": "الأردن المطلوب .. حكومة سياسات؟! &nbsp;&nbsp; زاد الاردن الاخباري",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9jOVRHRzR5NXJab0FiOWNrSkh0UGRZSWZBdlF3WXZORlJBZm4wS09FVTBYLVoxY1pMSkg3SGp3VC1wNERQTDE2OHBkRzNEcTI4U2RqWjA3WnM1YS1uZUZFOVRWQmt2UTl4M3c?oc=5",
+      "published": "2026-12-02T05:46:16+00:00",
+      "region": "الأردن",
+      "category": "أخبار عامة",
+      "source": "زاد الاردن الاخباري"
     },
     {
       "title": "البقعة ودوقرة يستهلان اليوم منافسات المرحلة الثانية من دوري المحترفين - قناة المملكة",
@@ -516,6 +408,15 @@
       "source": "قناة المملكة"
     },
     {
+      "title": "عيادة زين المجانية المتنقّلة تقدّم خدماتها الصحية في معان - وكالة الانباء الاردنية",
+      "description": "عيادة زين المجانية المتنقّلة تقدّم خدماتها الصحية في معان &nbsp;&nbsp; وكالة الانباء الاردنية",
+      "link": "https://news.google.com/rss/articles/CBMi2wNBVV95cUxQSllMTEdfcFZSQUpzdHdwX25GLWc1VG1MMl92bFBaVVFEb1hqUUdzVEg5Mk1iczN0UEs0cnE4RGZIV3ZVZExQdWlQRnhkUzRKRG1EVVhEWmpqNklXR3c0dFFDcWU2cEpERW8xTkhXY2xNVkUxRHZWVW1LczgyaDVZbU0xcmhQaDFHenVlNU5YdnpteTNGdjQtYkNTUFYtc29BNFhYbWJRUkVlUGFyUFl3bkZCc2pqdFJRUUFoTnljN0JSZGFFT08xU0RUVU1NNk1rM1pCaUxrOHZCT09jdkNRZXpORmpPY0NHd09hZ3RBNzhvUEdQdFBHd1ZBaUxiWDczVmdzbVBGa3RzdHdyN0RMbHJOeFZmbHJLV0dJa2FXV1RzbkRKbXBWNWZocGpZOXNvdXdSYnRiejl1WXZ3enkydGFXZDB1c2xMYTlIZ2dOUDZueE1QMVY2cXBOSDNsWlloUm9MczNzcmpVVUlhbkJJWW50elNsQ2tfa2RmYW1ucDYzbUpFSXpTdlptS2lvZVFHQXR1VW9UTHlWMDdHajEtZHE3MWRyV19wc0Q3dExweTVpWWdSTV9NQ2hZMFlDV0d3dEVBZTlYczJJUGVHb3ZIcDlnenR2UWZNZXdJ?oc=5",
+      "published": "2026-12-02T02:18:03+00:00",
+      "region": "الأردن",
+      "category": "أخبار عامة",
+      "source": "وكالة الانباء الاردنية"
+    },
+    {
       "title": "من \"توسيع التغطية\" إلى \"ضمان الجودة\".. واقع أطفال الأردن وشبابه في 2026 - جريدة الغد",
       "description": "من \"توسيع التغطية\" إلى \"ضمان الجودة\".. واقع أطفال الأردن وشبابه في 2026 &nbsp;&nbsp; جريدة الغد",
       "link": "https://news.google.com/rss/articles/CBMizwRBVV95cUxNdVJrWng4bGxNak5iWkdJekxtV0RaZk4tbGxPMHhHeEk5cmFBVklvVlRhQi1YSUtIazVaa0dDSkt3bE9GTHNiTVk0X3Y0a3BYMmg1eG8tbUlDdG5iS0djRzdWdEpfSDBHME1HUVVHUzY0RTVwb0k2Zk5SVmsxMVhSVzZDbGo2T0VrSmQ2ZVo2YmZnazN2TWt2SE1vc0dFWVRQNzRnZkk0M0plRmFfMjVrVVNOUjNnNmJNamZFZTlFVEdTQllhd1l0akg2M2h2VWtLakZQclJqUzNLR3NpV1BUOUpZLVJ2cGZDY3EzWXZSTlh2RVZKOHhNRjdmZVdxNVVhX3I5TlhyWnRjZ2pWejlmbUdBUGRfRkpNNUVlQUdsVzk0VzFrNi1xYm9OTGtpU1ZZQ3liSDhDWUZmbUVGeEMwQ0EyRFNhT0Jfc2hieF9JZjZ0UTNqck1FVnhtX3laVTFmT19oX0VPOUtnQU1RTWk2U24wSEwtQXlTU3h0anFEN1I2U2wwWW9vbVpGNUN5dndsTVlNTFNaUC1qel9BVzE4MDVvYjBObVI4VFhkMXdmQU1DU1Jibm5NQk9NdkJTNTMxOTRrVG85NkdOYWRsNnppbEIxNFMzbFZNdG4zSW1hMEYycWJIN2lKTEpmam1JczJWQXdUWnJrYzRYVi1PSlU2aWJCbVU1ZUJYaWU5WWZfQ19UbGtud09lSTRjYjZwakt3TjEyRVpPVHdQZTBpajNDVnUzbW5EaWZFUG9YbE5YTTJaVG5LZE0tZHJnb3hUeTA?oc=5",
@@ -523,6 +424,15 @@
       "region": "الأردن",
       "category": "أخبار عامة",
       "source": "جريدة الغد"
+    },
+    {
+      "title": "\"ملتقى إربد\" يناقش هوية الثقافة في عالم متغير - وكالة عمان جو الاخبارية",
+      "description": "\"ملتقى إربد\" يناقش هوية الثقافة في عالم متغير &nbsp;&nbsp; وكالة عمان جو الاخبارية",
+      "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5keVZWWGJMZEphdlN2S0NQOHRDQXd0RGtNNFZzbXJCYk43QnpMQ0w5ZXdjMWVWRUtpRXZaQWFKcmtBYV90LWJ1ODJ4ck8zZw?oc=5",
+      "published": "2026-12-01T17:47:21+00:00",
+      "region": "إربد",
+      "category": "أخبار عامة",
+      "source": "وكالة عمان جو الاخبارية"
     },
     {
       "title": "الأردن لا يحتاج إلى تسويق سياحي جديد… بل إلى منظومة تصنع السياحة - وكالة عمون الاخبارية",
@@ -561,12 +471,12 @@
       "source": "وكالة الانباء الاردنية"
     },
     {
-      "title": "الحسين إربد يتعثر أمام الشرطة العراقي بثلاثية في دوري أبطال آسيا 2 - وكالة الانباء الاردنية",
-      "description": "الحسين إربد يتعثر أمام الشرطة العراقي بثلاثية في دوري أبطال آسيا 2 &nbsp;&nbsp; وكالة الانباء الاردنية",
-      "link": "https://news.google.com/rss/articles/CBMimwRBVV95cUxNOE1FNHY0WEV3anlKTTBPMUVDdjY2TWM0QXJZQjB4Wmk3RkRuOEx6RFJ5bnNJbkgtVHl3cFdQS3VmVGZ0Y0c5M0dQN2dkRy0wSWxQSVJKdHRtekF5b041QTd2dGZYMDdMY3dlbndkaUZpaEVKclZsRWJzOHE0TE9pemVDcDRhNHVoWHpna1lVSEp6NUdXLUlPX3pMMndVU2ZrenduS1dfR212QUhLNkpmak5NOVFvSDZfcUZIVmlvcmxMeVdTVE1UT1U3NnVEaEVIek81ZEk2cENoZWt0ekR0RUdoTGIwVWJScFUtREVZaVBPNGUwWXUzVno0Qm9GVHV3TGY5TDZmM09lUGo4bzZHcGxpMDNjODBZMkpNSjdENzJEbldaZjFKYjQtbjItajdjVk9hU2VIa3FocE1odEJ3TExoTEtnZUZsS1pqakprakJ2RUJ6aEh5RUo2eHFhdGFBckROdDROOG5ucVpwaVI5dDFyc3JmN0dOb1JSSnVwS0xVcEZqOFRGWWFieUFvR2N0NlAzekRLbGNDRjQzVjFyU3plUkZXN3JlOE5nZlRGRmxiVjNqLVNnODEzQ3I5LXhIQmNWUWZQU3g3TjFjYmhpUDRMelFqcFlGR3dkd3NfRmZURm5uZHdEREtBTEwwT1c1OFZhUm5yZVRtNGp5RGRUZW90VUF4eUF0b3VXNks4QlZ2M2ROYXBITEhYMA?oc=5",
-      "published": "2026-12-01T15:08:45+00:00",
+      "title": "يوم وظيفي في إربد لتشغيل ذوي الإعاقة غدا الأربعاء - وكالة الانباء الاردنية",
+      "description": "يوم وظيفي في إربد لتشغيل ذوي الإعاقة غدا الأربعاء &nbsp;&nbsp; وكالة الانباء الاردنية",
+      "link": "https://news.google.com/rss/articles/CBMitANBVV95cUxPWXVka1pLV3hZcy1BMG1oa291cDFoa001cmNlUVczbkNpVWg3VjN0dndVOHFIdDRKdlJYQVZ4Qm8zYWFlUFhfdTE5dkxhTno3OENXaktaeFFld21TZHFIMkhObVFKQ1dadUN5NVNRU1FpSW9YVnN2WXhqeURCdFNrQmdfSDlIZHdLQndiNWpGZjFyeTQ4S3FXZk9kQVBrMVhzMGpDbTJwemFfdDZjcVZPd2FFYVZSU2Vkc0p0bGFIZkZSUUZMVnV3dUhxRGh5aHJ3Nl9LcXF3VENmRXoyVDRvRmxnSmV5aGFYaDQtRElwbldBRUVzdTd6N1dlWG8ydHlWd2RVUnlidWZDWTJFYXNhT0lPQWdoN0E0TUNZT1pNV1hjT19VbE5nemlyWFNJUXFja2dySUs5N0VnNWhlWDlOT0Rub1B6VGd0VEhJd0xIVjFOY3FvczlmZWZLRFdEeUxOVUp1TlNQQml0ang2d0FFNDhTZ05aT0ozWnZKeWEzb0FnTVpwekN3bTFLVnJyQWdneU5pNmx1aHN5OHA5VEItY3dKS3BsR2V4djNMejZsUTR0MmNV?oc=5",
+      "published": "2026-12-01T15:33:45+00:00",
       "region": "إربد",
-      "category": "رياضة",
+      "category": "أخبار عامة",
       "source": "وكالة الانباء الاردنية"
     },
     {
@@ -579,30 +489,12 @@
       "source": "وكالة الانباء الاردنية"
     },
     {
-      "title": "تعادل السلط والحسين إربد في دوري المحترفين - وكالة الانباء الاردنية",
-      "description": "تعادل السلط والحسين إربد في دوري المحترفين &nbsp;&nbsp; وكالة الانباء الاردنية",
-      "link": "https://news.google.com/rss/articles/CBMihwNBVV95cUxOSDNscWg5WS1nci1hbU1GZFA2dU4tTDRVdzl2V0IzaUVacVFlQTZsSzBwOWU4allxRnNDb3RTeFhGbzFGZ0xJWUk2UVNFcnc5ZGdSTUNXVXg2dVpFeWJFS1hhd1BRZjVuZU1pWEFRWmtwc2tFX0Fqb0pTYUhkN01WanRUTG1hdHk0STZaVzhCaVFZcDZKWE9lcXVpUzBMVm5kRGlnQlhpUVk3ekd2MTZ3SUVHN09uemdHZDJpWXFrU3MxM0UtV3JIYjh6WDhkWjIydGw2LWZNcjFGT2stTUl5ODhaM2dtTE1jYzRndWcwV21wSDR2REhRSXpEUkpUSThjQUZYMjVLZDk0blVseU5Gd3NISXRIeEZMdVVZMmc0Z0RnWjVwcWFQUWlwQVhPN0R0S2lFT0F0enlFS0pxUXAtaXJjZWFQZ1lyLVV3VU0tc3FqcVNKLWdtaGhMUlNWZUVlSExMTnJlbzI4YUYyNGtnVzljNXZ6UWVGX2hLWEZvSW5pWkNZdG5z?oc=5",
-      "published": "2026-12-01T12:41:26+00:00",
-      "region": "إربد",
-      "category": "رياضة",
-      "source": "وكالة الانباء الاردنية"
-    },
-    {
       "title": "وزير الشباب يرعى فعاليات ملتقى الابتكار الصيدلاني في جامعة اليرموك - وكالة الانباء الاردنية",
       "description": "وزير الشباب يرعى فعاليات ملتقى الابتكار الصيدلاني في جامعة اليرموك &nbsp;&nbsp; وكالة الانباء الاردنية",
       "link": "https://news.google.com/rss/articles/CBMiswRBVV95cUxObDc0UTBkY2tRRFY5R0ViSEpnMWtlVHZGajFDaFUwSG9MZEtwUVhpRDVmOEFITlJtdTcyOFZGQUZSRlkxZEdCZk5ZWHJkUWlrYjJkX1lmbUpJNnMzUzFrSE5OanpVaHVtTkV4aGVJZkd3ci1SOWVEOVRHUHFZb2hNT1ZrM051VUFJUXJuOHJkVnV3cWpmelZrTnl6LTNUVlJkQmlDUDNOcmhJeUtNdW1HSVNITFVoV1p2TGVaSUUxZTMxWVBkTlVWMUtPLTZnV2ZpS1c1eVR0YUsySUNSNUh5VHo5MUE5LXhITmVha1VkSUZ0Q0FCeXRXOWg0WWszeDVfMTQwQkJwSTZXWURCZjFqLXhLVVNuY1ZnVmdTb1djbzBCYVJ5WWtHN05SdlZtX1lldjNrYVJqWExyd3ZKdE0zd0lmWm5DQ1VuQVZjRkp0dGpaU2pNeVo1ckptRkFPLUNGcDloajZ4QVdDMXBrMS1EZlBfXzctTnh1dlV3OVItb3BtN0dTMnB3VVNnaU5Ub2oxUXdoZXJXLURQUFZoWVcwNFE1T2J5YVAtSVBHUGZXZldDNXVvLXhncm5WWUtycjR6dU5Vak13cHI3Y1RxUnVCc0VwVEwyVnlvZXdVTzgzc2lyWU83WFVDSnp6bGpZWVFDMFN0Q0xBdmRHS0xLV3VUTFZabWFTRlpBemJBSGV5R0JtZ09KMDQwUnlxTUVlMHFUd1pHTTBnSU9DY3dCOFZqYXpEMA?oc=5",
       "published": "2026-12-01T12:00:05+00:00",
       "region": "إربد",
       "category": "مجتمع",
-      "source": "وكالة الانباء الاردنية"
-    },
-    {
-      "title": "الحسين إربد يواجه الشرطة العراقي غدا في دوري أبطال آسيا 2 - وكالة الانباء الاردنية",
-      "description": "الحسين إربد يواجه الشرطة العراقي غدا في دوري أبطال آسيا 2 &nbsp;&nbsp; وكالة الانباء الاردنية",
-      "link": "https://news.google.com/rss/articles/CBMi5ANBVV95cUxNaDByeWN4R085X3gtY1lOZXpYME45Y1NlNF9jVEx2TnVsWkFGNTJvZEk5NWprcC04aW9BeFVoaWlTSC1ZdEQtUGNMdzJZWEhSaVF2R1BsSGYtZkxxWlRIMWtkSjVSQWtCTzg0QktBZnVHWk1yNUxEdi1hSmkyaXpWN3g4UGxqcjZFT2FPV3JkNkU0N1NTZ3Y4XzlQd3JZYUVfdUc5cllSSWFOaHlZVmFJaTZjeDh5THYtTXVGZmdjRW1Ec3h1QjNiVXQ4QjlNNFlFZHRRX3RxNVMtQkY5aUhLa3pndEdFblZzbE1QQWVZVERrQ3BCWmF6UUZkdFprZ3Bma0IwTUwzbWJPaWZYcEVmUDhPZ25HTktKYUtrWDlTcG52UG5DYXRlQUJ1RkRjSDVZX09kVkxNcEo3Wm5tV1BfNE9ZZEJ0TUlsbjBEN3UyWmJVTjVKbVdaeVA5aUVNTURPMTBrQlFwc1V1MWh4Zlg1Tnozb3AwOS1TNXpfZ1NGcmdQanJCN2N0akxFemVvelFDeWlNSF9pZkJhQ2NJSXR2d3IxQWpJNUpzTTFRUHlwNjFzNFFFYWl2YUE3WlFldFpOaFA3elF6aTBMNXZ6OHQ1X2Z2cG1YZ2J0MHV1bHJ3am5DcVJD?oc=5",
-      "published": "2026-12-01T12:00:05+00:00",
-      "region": "إربد",
-      "category": "رياضة",
       "source": "وكالة الانباء الاردنية"
     },
     {
@@ -624,13 +516,13 @@
       "source": "وكالة الانباء الاردنية"
     },
     {
-      "title": "صراع الدوري الأردني يشتعل.. عين الشمال على قمة الفيصلي والوحدات - winwin",
-      "description": "صراع الدوري الأردني يشتعل.. عين الشمال على قمة الفيصلي والوحدات &nbsp;&nbsp; winwin",
-      "link": "https://news.google.com/rss/articles/CBMi9wNBVV95cUxQZFVsdVFTTDlPeXNGX25QLWdHYktvdGwtaTZMaXEtTDJZaTlPNHVVUzBsRldqRktsWlRydWhZb21MeVQ2ZjVSaktlNnUwN2NaRFlNR2lZTEVoSW00Ri1xcnliNmhOYU13RjM0Z3BMeWs0WG5UbjBsX1JIMnRLQ1lnTkJYYW9zanRXTVZ4dldlT0toT0F6MzlDYjdLZTFpc2JnVkxMbkRka21TS0UxdnFDWWlGSEc4RlJnWXZZUURuOHlGazlFbjg5OWFydm01c000QW5vZVdUZUdaTXlhMmJVakJSZTBEOEFRdjV1WkJBV1pDa2tTbm1vSG9rZ2gwc2piNXlNZXZ0dDZ0OHh4bUVkeTZnSy1zMVh4NnctSVJGLVUtMzh6ZzZRdk1vNXNoRnc0eUJkSS01MFA5TWh1T2NkS3d3Yk9Xc2dMMndUSWxXM0hGSDRUdHl3bEp0dGhGa21xRWZvNWNLakVlVFAydU1qNllOakpuZ2ZIb1V2WnFKUXBxZDlrS1dRNjdodlhPWkF0dWU5c1hUTkpvVmVZYWU0Y0RHbnVSUFlZeHFhOXFaVUxFNXoyWERFUDEtT2RfaF9hZmR1OXMwVl9xa3E4R0dzbzd6b2praWNMbEpXS19LVG9iSEVsMDJiNXNsUmJTNkJNZ0ZHeHRkZw?oc=5",
-      "published": "2026-11-30T16:45:24+00:00",
+      "title": "منتدون يؤكدون أهمية الكفاءة والمشاركة الشعبية في انتخابات الإدارة المحلية وتطوير العمل البلدي - جريدة الدستور",
+      "description": "منتدون يؤكدون أهمية الكفاءة والمشاركة الشعبية في انتخابات الإدارة المحلية وتطوير العمل البلدي &nbsp;&nbsp; جريدة الدستور",
+      "link": "https://news.google.com/rss/articles/CBMi7gVBVV95cUxOWnl0SlZMMENBVXJwMWZENU03Vm9MX1NiS2M1eVg4dWlRQ0hIdThzWmJmZHo1cld4VXZ6OWNpTDEzc0JRd0ZzdjRCektrMFRNRmhkLURPQ3RsYnhuOWJIU2Ryb1dSdTAzMDZ4YmZTNE1JalI3eFpUa1U4ZDRQX0pHeU5mMVJLY2ctY1VBYk1IVjBMdGl4RnoxakVGNEFhR2xGTV9pZWFXSEMxX2t1a0pFQU1jQmlLck1ramM5RFZ6SWQtdkViQmdJREVxSnYyOEZOaUFwWmdTd2hSNHR1MEQ1ZDZWb2hGeVBBSFFYWm1Uc295bFlKZmtwWVJoTW1MekFyaVBQMG84TmJfUHZjWjVBMkc2VGJ5REZqYmd5T3hjTHdmV1ZOQlNsNVJOYjJRNTdVaGpuTUI4VUF0M1MxSHpTVnVKMWU4VVpnSzd1QmdUMFpUUmVOY2M0TkQwMVRmSWdSZndXei1HbW5qZUYtLWlmQV9weUJzcTFaWlp3Njh1cTRoRENFTm9VQUZFLXlQc1JPaEY5SmhPQm1IVVAwczhDM3lHU1NxcEh6TE41dUp6YjFKQ2FhaWx1emhXZW1RcnU5eW93ZVZLb3lCQlhjcHJxSDZkaEtEbXFob2Y2cVlpZDdaajZVTl9UbnhZc0NPUGVyeTl5dzdueHN4dEQxSHJEb2NVRXZyNkZ5VWJZc2wzLS1aTFNlaXRUYlROS096VVNGMm9WZm1FYkR1bXo4a1FtaGRrMG1fVm9jRHVOa204c2hJczB2a3NHRUpqVk1UYlhlbTZDZDhDTUt4S1BGRWVUTjRBSUs3OWhNZ3FHNUdhVXhqMUdVa2RvX2hrNFp6OFVtS29nZWxsSFBxOEsza2F2SEwxQnIzbFUxcjFyQThwVjdidjEtVFNWMmlzQmlvV2lvSTFjejJKSmtBckJxU3NSRF9rLURwLXFhUXBfQVV1UzgtTlhucTE3c3FvRnFQTTBDeE5mZkxqUU56R1RWM0E?oc=5",
+      "published": "2026-12-01T06:50:14+00:00",
       "region": "الأردن",
-      "category": "رياضة",
-      "source": "winwin"
+      "category": "أخبار عامة",
+      "source": "جريدة الدستور"
     },
     {
       "title": "حجازين: خطة متكاملة لتطوير 13 موقعا سياحيا ودينيا تمهيدا لجعل الأردن مركزا عالميا للحج عام 2030 - رؤيا الإخباري",
@@ -642,13 +534,13 @@
       "source": "رؤيا الإخباري"
     },
     {
-      "title": "المجلس الوطني لشؤون الأسرة واليونيسف يطلقان أول تحليل شامل لواقع الأطفال والشباب في الأردن منذ تسعة أعوام - unicef",
-      "description": "المجلس الوطني لشؤون الأسرة واليونيسف يطلقان أول تحليل شامل لواقع الأطفال والشباب في الأردن منذ تسعة أعوام &nbsp;&nbsp; unicef",
-      "link": "https://news.google.com/rss/articles/CBMi-gVBVV95cUxPN1dpalFSODVfT2R0bTQtYXRFRTFMSnBPbXZEbXZIVV9uVHFDNURLN2JNdjdxSnRqVlhvTzY3RWNPVFNfOUtkTXJKNGIwb0ZrTlBuMTBoeS1GLXFFYmtvV2ttZGhRLURvd2Nmb1RpdnRmeVplNnBWS3ktb2I0UEtFbWR4d1RGSU1iVDJNRU1LaU9KZ1BTT0tvRUpHTS1XZTlCcndneGdSQXE0REx3WlBXdDlSYzF3YXhFeXJmdnNSb1RpTE9xZkVRX1JIcExuay1ON2JmZjViNFJkcGJCQ1E0amU5NUw2TXV3YVpyS0pMd0JNcmcwUndHY19fWHhRbU9iMDFQM3ZQZld2dk8tSTJrcy1meTNXNThJWjVCeDk1UlIwRzRhUFBCTUI1MmxBb1lINGVGa3BIUU9UY3JESkl5Y0dBdzFXNENyWFNUNGdKR3RRZjYzXzVuRkZwZExxakdITFBydFgxamo4eGpTX3p3cXdKYVZjMFBZaUpoRG5Eanp6aE5sb0tMSk9CLV9kVk1vVkFpUjQ4NEpXeFQzcVluWFJfSXlaWVlYcThzNUpiekRJQzZOalJFNUsxdVg4aEFQWmczSV9sUVpGelRQZkNxZW82TWJhTFJjNXhoa3BmN2RId3VXMnhQNFpYWG5wTkpDMDFDZXI0N3NEWWVjMm4yQ2h4LXkxYS1Qd3lTRUJmU09kOGEydi1NQ0tBRVFkUFZpN0JldlVLWVJKSlBWR2UtSFhWWDFnaTgwVlVQRkdLNWdzU2ZnNkhOLU5YalpZUWx4ZGtZd0djQk16dUprNjhLWGZYQUk1b1llbHlWdG00dC1nU1REQjh2dkJIM1VjbWZjdDdrZWtHVUMwMTJYMERnMEhGQTVIU2FJVFFJc1Z5UEw1UWFBSWxyVDJZOEJPMTFrRUVqN0lUZzljV0RFVm1ESVA0d3hiQlpTdE9YQmNFVkVnc3VqRHlqRmhvMEZTTmd6b1RHaTNTTzA3QWlWMHhLVzZMdDF3T0psZnc?oc=5",
-      "published": "2026-11-30T02:53:45+00:00",
-      "region": "الأردن",
+      "title": "إربد: منتدون: الانتخابات المحلية ترتبط بخدمات تمس حياة الأسر - جريدة الدستور",
+      "description": "إربد: منتدون: الانتخابات المحلية ترتبط بخدمات تمس حياة الأسر &nbsp;&nbsp; جريدة الدستور",
+      "link": "https://news.google.com/rss/articles/CBMi8ANBVV95cUxOSVEzVlVscG9odllNNGMxelhWNEdzb2Ffc25wN0x2TkRfQW1OWGs5Q1BMV09NMFh4cFhhZXNXc0s5TW5KN2I2Z1dKb1JvV2xURUJQRENUcnR0UzV1aFNobmcwb0JDWGRhb1kzX1phSTRSUm9wckdZVmhFZk1iaWZxYnF6XzhOR1lEcXVwWUV1RHJKWjVDT3o1ME5qTXZxNWZSVG1aVXFFMjdPNWtjQndKSlVrZ2FBUDcxS1BlNnNtaG1JNmZDamRrNlJtbWV4dWZISnowY3I1cDctNDJnd3pWaUtOSjJaQVNEVWNJbEZTeUFxUm5OR1ZaeHp6dWZKTWZROEVxcjVOUzVjSnYwWER6TzVIQTZud2tuVTdIMXhDZGNNNHZvMDJWdG9ILXhqRE9FTHZzVEJqQ3NhRFo4aE5kNldmRVFtWTNIVHZ0Y0liVURzRlFXaTcxZ0JBNTFMeUdwdUhiS1Z1UnptT1oyMy01ZlhaN19xWEJtdS11dnZOTjBtMXF0bDFmendqeVloWFJZRFJoT1pLcXc2MFFPSkJMSVV1T2VYajR2cExxVElBaWpnY18yNDJNMmhkLVhPU1pzWGx4RUItRkdVVGtIQ3g0V3IzQVdORkpRUHd5T01SMDhJUndhVGdOMS0zSVh5NEZh?oc=5",
+      "published": "2026-11-29T21:06:46+00:00",
+      "region": "إربد",
       "category": "أخبار عامة",
-      "source": "unicef"
+      "source": "جريدة الدستور"
     },
     {
       "title": "وزير السياحة: 4 أولويات أمام اللجنة التوجيهية لتطوير القطاع السياحي - زاد الاردن الاخباري",
@@ -660,6 +552,15 @@
       "source": "زاد الاردن الاخباري"
     },
     {
+      "title": "النقل المستدام.. خطوات لتطوير الخدمة وسط تحديات التمويل والوصول - جريدة الغد",
+      "description": "النقل المستدام.. خطوات لتطوير الخدمة وسط تحديات التمويل والوصول &nbsp;&nbsp; جريدة الغد",
+      "link": "https://news.google.com/rss/articles/CBMitARBVV95cUxNVkFQclk4Y29JcWlGaVQxcjhWUXJpRURoTVJHQi1xUEdZYm9CbjN3b3Zjb29OLTNXS3I2T0JHZHBMTkE5Nm14b1FhNkRGaWdHSDB6RDBtR2VkNEk0YmptYTg5dzlid3FZMWsxblk2U3VWNkZsc0xlUEJyR0RkTlZKZFlqNHpZdkJhanpORjM4V3djajFtNndJQi1uOUpRQzNJZEN2QktHLUFVb2JlaWZNYVJMQ2JrX3Y4UHo4NjhVVVV0Z2xlNk5TZ1NBTi1FZWZZSHYwTVU2MWs2YkFYQ1JwcnJFY3RHVDJLTzRnd1dTNHBBTEdXS0RUQVVkWUpSNlFiTzZtR1hjYVZBOXBuRFNZQ3R0SDFqcXphSjdteHFyVE5wU01SbTljWUF1TEJNeGIzMF9ORGNxSU5TZUtLczNmTGJURnpVRmtXWm41eFkwd2xJOG56SnZLbEdrWEZaN0Flb0FVZmlEQ3luaXlpeDl3Y2M1d0Itc09xQmZvSlNqR2pQLWllRUIxQUdRSkYyaWNXc3Bqd1h4NGtxVHdsdmI5ZkR3YjZndkZIR3huQm93QVlwOXp4aUJoOTVaZzFWVG1JUFhoREJtOXNHUkQ2dTRsdHBSN3pPeTFFc3hTTFcxakJFRXc3bWZkMjlWRVdISzFSVTZnTTRFZnk4UmZvZGhkdFpObE5naEg4UE1qRzBLOHBmOGRZbnNoenptRmZJSUZGQzd5eGtzRi05ZUJUU0YtZVVCcTM?oc=5",
+      "published": "2026-11-29T18:52:18+00:00",
+      "region": "الأردن",
+      "category": "أخبار عامة",
+      "source": "جريدة الغد"
+    },
+    {
       "title": "وزير السياحة: أكثر من 40 ألف شخص قدموا من خارج الأردن لحضور الفعاليات والمهرجانات - قناة المملكة",
       "description": "وزير السياحة: أكثر من 40 ألف شخص قدموا من خارج الأردن لحضور الفعاليات والمهرجانات &nbsp;&nbsp; قناة المملكة",
       "link": "https://news.google.com/rss/articles/CBMi4wRBVV95cUxNNzllYjdERFd5VlU4N1VrMnR3ZlZOTjcyMko1SkVsTnZpRUZobmRtN3VlMm1aZDVKZjB0bHNtVnlydDIteWFoR1NETF9SdmZPdVR1amhHbkV1a1lJNFZnWFpjNnlMZ3JuYlFVdV9tNFVydmc1aWNzbjRwbDVJNzJCcHJzM3ZNb1dKUmZ0TU5yT3JjS1pnOE1VTzJjYWtFZldjTEV2c1V6bE03aEJTY2N6amtFeGE0dmU2a2xxaVZGc0hoaVhkRVNKWDJBZkwtRk1adGw4cTdpMndtczRmR3dVc2FNUGVHTXZaY21ab0luc21KOVUwRzVCbVN1bmVNS0FNRm4wQ3hfTkNlNENZRmgyOVd3aHVoQlA3Zkk2OEx3aDBxSFVURVNZdExkb1p1MmdVVFI2XzI1dkt4cTkxNWR3WEZSOGVva3lDbnJpZ3pSZGtiZkF3Y1VRaWwxQ01ncG9oZ2FqWUtNQUZVdmRZc1BKX1FnYjB0VzlHREI2eWZSMmxiTUozajNhWTNEOXg0SF9lcVlORlpaTUt1OVRrYmZNQXI0RFh2NW9xS3Y3WmtzOUl6clpwUjA2TkdpR0xxRUc2QmNMbVYtbzlGUC1McFVYYjBzcW9xdnZfLWlLQmhpTElBLWRZdTFZdmpMd2ltR3ZXSElKMUhxVU5UT19iNEJQYVpkbjZQLTU1MUJaS2g2WXA5a0VZc1RIaTVLZkZlWHhCaU1fNGJaR2Y0MGlKQmVvOUJPTzM2dklZY2xCV1o4aGRHem41cnJmQ2o3dTRjaFREb0w1bWRNaWcxZU4zNk1YSy1EOA?oc=5",
@@ -667,24 +568,6 @@
       "region": "الأردن",
       "category": "سياحة",
       "source": "قناة المملكة"
-    },
-    {
-      "title": "«خناقة» كبيرة في «ديربي الشمال».. الوحدات بطل ذهاب الدوري الأردني - صحيفة الخليج",
-      "description": "«خناقة» كبيرة في «ديربي الشمال».. الوحدات بطل ذهاب الدوري الأردني &nbsp;&nbsp; صحيفة الخليج",
-      "link": "https://news.google.com/rss/articles/CBMi5ARBVV95cUxOYXFtTXdCdDJqR3NPNkh0WWxJbXlrcjJ5YkdmbG5RbkRGck5GN2VCNzh5bk9wcjREUjhwZ0pjbHpOX1gzMHNuTVJXWlhFNkNRcjJJSjlseHZaNm1VTEFWNFBBUmdZcjVRaERBcE16dzB2d2JpQ2JXaGlKdjNHYjk4Z0JyOFNYeXB1RkNMRGNMYUd6aENSbm1mMHJXVG41ZVNWNk1vWFpodktOcDhrMndrLTdLTl9FS2V1NW84b1I5RzdvSGgyQVJZT0cyTDBfMWNmQkpJTXVIcUY5MVg2eDQxSjVOYjVDQl96LWpSakRxZFlrcmsxTFZuS2JaVWhLSllzRTI4ODRRUF9scWMwV3hxYXJVTDVpeG5seDlZYUlRdC1USGhEcmdjLUsxMW1iUFN0VlJfQnJEM2NwVFFzcnR5RFVkaEZWcFk1N3VJNi1CQ1dJOWl1SGZRU3l4bUhIQjNnMGE5REdmd3ZNVXVMYVZ6R0VTRG9MMEtiRjlLcVBFcnh5Y2V1bGtBdk9uZFh5OTBBNUpBdFhXdFNhLTBVbHl1TkljdS1mQ3o4UU1rSEpEWEhxQ09PVGQ3VXZuQVlWR1VfM09vYmI3b1g1c1BXSzYyTGFvN0lxN1FjcjExa3MtYkpVRnZaM0JRZXJHOW85cjBoaE1TaUh0amRBcTJUZ2VsZlFzVWowY0dkLXRzdWNQM3RoN0NNTVdVTktwbUlKZnN0UjFPTXVuaFgySlJfVXgyWmxycGxmZzVQVWl1c1VsdHdicmxnSWF1UVRRWXpxdTFPQmJTN2lLTkRycjQ0TmI3RG84YTU?oc=5",
-      "published": "2026-11-29T14:32:39+00:00",
-      "region": "الأردن",
-      "category": "رياضة",
-      "source": "صحيفة الخليج"
-    },
-    {
-      "title": "تسع نقاط من تسع .. الحسين إربد يحسم زعامة الشمال بجدارة وإستحقاق. - وكالة عمان جو الاخبارية",
-      "description": "تسع نقاط من تسع .. الحسين إربد يحسم زعامة الشمال بجدارة وإستحقاق. &nbsp;&nbsp; وكالة عمان جو الاخبارية",
-      "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5GeC1JUTNmVktXV244V1d3YnZFVE5ZMTFlcWpVM1NfekhQMnBzTzMtM0t6YUltd2U1NjdFMW9tR3N0OTYyMFpVMUhscUZWQQ?oc=5",
-      "published": "2026-11-29T04:19:21+00:00",
-      "region": "إربد",
-      "category": "رياضة",
-      "source": "وكالة عمان جو الاخبارية"
     },
     {
       "title": "وزير السياحة الأردني: نعمل مع مصر لإطلاق برامج سياحية مشتركة والاستفادة من خبراتها - بوابة أخبار اليوم الإلكترونية",
@@ -696,67 +579,22 @@
       "source": "بوابة أخبار اليوم الإلكترونية"
     },
     {
-      "title": "الحسين إربد يتغلب على الرمثا في دوري المحترفين - وكالة عمان جو الاخبارية",
-      "description": "الحسين إربد يتغلب على الرمثا في دوري المحترفين &nbsp;&nbsp; وكالة عمان جو الاخبارية",
-      "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9qNk1zLUN0RlNnQk5sZUhIWk9aaVU1YkpMV0xaTWY2dnotdWpKZkFBcFhGVG9ETlRLYXB4bXhvbTAwcmZCcjk1Njc4bXJiQQ?oc=5",
-      "published": "2026-11-28T19:22:49+00:00",
+      "title": "الحسين إربد يهزم الرمثا بثلاثية ويتقدم للمركز الثاني - صراحة نيوز",
+      "description": "الحسين إربد يهزم الرمثا بثلاثية ويتقدم للمركز الثاني &nbsp;&nbsp; صراحة نيوز",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBFckFGWE91ZFplWHZqbVNVUW1NMHlhREZ6WUlPcWdIRnBrN1dSeWdlaEZIdk41dXJMUGxZLS16ZXQ2SVRBekg2UThvOTllRFNBRHlvWENR?oc=5",
+      "published": "2026-11-28T19:16:00+00:00",
       "region": "إربد",
       "category": "رياضة",
-      "source": "وكالة عمان جو الاخبارية"
+      "source": "صراحة نيوز"
     },
     {
-      "title": "الحسين إربد يتغلب على الرمثا في دوري المحترفين - وكالة الانباء الاردنية",
-      "description": "الحسين إربد يتغلب على الرمثا في دوري المحترفين &nbsp;&nbsp; وكالة الانباء الاردنية",
-      "link": "https://news.google.com/rss/articles/CBMihANBVV95cUxPWnF0Ri1Fa3A0RnN6dUlfMm9vLXNmamVoY1JyUFo1aE02ckR1UEJUUGhOaW95RmZGSFB3YjNqVlRQeS02U2pGazJnUVNZVkVQZ0EwSHpUdGxEeXkxSFVpQTB0RkhCMlNJSHZXVjJZT1Fpa1A0UkhubW9raWxWZHZLLWhSMHJ6YW5MYm9lVGVKeXd5VWRycVdZZWxRMHpnd1IwXzdLbC1FS19YR1o3cU1iTXprbnpQaWdOREdpU2FkM0NuNUlWUmV1TVN0RHFmQlAySXZUcnhDWnRVdnI5ZmMwUHdCb1JZelJMbWNmWXpaMDhKS3RzdXB5SW1mUGt0Ykc2VzBFYlNndzR6T0VQdVdOVkk5ZTRNWTdPTkxfeFJFcDRuQTZ0QkpqanJQeExBeVRhc1dRZkpFcm5DNnVZdXFNaUZlNUFsbjI0aHpmZU1MbGEzalBHakM1d2Nncl9SdVhaWHExS3otOGZwWlYzMmZvVlUzc2lDbUdxeFo3ZTdjci1VdURZ?oc=5",
-      "published": "2026-11-28T18:59:16+00:00",
+      "title": "عدنان نصّار: الأردن: إنتخابات بلدية إربد الكبرى… أسماء تتزاحم وبرامج غائبة! - رأي اليوم",
+      "description": "عدنان نصّار: الأردن: إنتخابات بلدية إربد الكبرى… أسماء تتزاحم وبرامج غائبة! &nbsp;&nbsp; رأي اليوم",
+      "link": "https://news.google.com/rss/articles/CBMixwJBVV95cUxPc0JsaTVEdTJhZHZoLThtX0phODd5aFZlTlh3QTRLY1MxaWFYa0wwV19wV1dEX1paOVc2blZJUDVhMzRUTUVaR2xJWnVOSG9OWm51N2lRaHRHRUVVQTZUUlUwZUo1VUZWYjdCaXhJR085d1V4ZjFDS09FYnJyb25EblF2Tl9IRklabEpoRDFaamNCSWJZMzlKNDhCdWVmTTRPUnZQY09QQ3diWUlNTkZuZUM5MHdzdzF1cGwtLXdnS0RxYnV4a0hlV2dmSHlQT3N4ekdRVjNhNmZ4VGRZVkJZYy1xUHpFcmY0eDFvajlhUzlrZlVjSkdPTkRfQ1UwQkhUcWFPWUJ2d0FLcTRDSUdYMFhhczRjYlphV2MwbHNBRjE4QkpvWENaMzFXUkVlUUU0a1NHN1AwUEliSk43dzBYaTFJSmJDX28?oc=5",
+      "published": "2026-11-28T11:29:59+00:00",
       "region": "إربد",
-      "category": "رياضة",
-      "source": "وكالة الانباء الاردنية"
-    },
-    {
-      "title": "الحسين إربد يتفوق على الرمثا بدوري المحترفين لكرة القدم - جريدة الدستور",
-      "description": "الحسين إربد يتفوق على الرمثا بدوري المحترفين لكرة القدم &nbsp;&nbsp; جريدة الدستور",
-      "link": "https://news.google.com/rss/articles/CBMi2ANBVV95cUxPcmIzMFVhM2dGV05KNWtfbVNjRThKVmdGQjJ1YVgzZGI0WVV2eEJydkR4MnhfbS0xbVh2Wm1TRlNhbFFKUzVkZksxS3FNMTlzNHZyaGxkb19vcTE5dzdvQk9PbW5qTVhEbHVTR0JtNkMyN01OUjY5ZlZySzUydi1ueEpkM1JMMG1rZmVxNW90eWRTLXNiS2JvR1dfOEpwc0hHaE1QNnpUZ1hsWmJXQTBYTGpuSksyb1dscXNiUjI2TkkxanZoUVM3ZWpJWmtMUEhpZmRoQkpRSGxkUHQtUmpmQjZMYXJxYzAxTE84UWlmWlFLRU01NzB1NE1wS1Exa1FfS2FVV1h0VUZUeWVLQ3ZJRjgtSlVULU1wZ0hwcVZ2dXFjeUdMUUkzbnlxLUlyMy1oQTRSTG40bHQzNEVUWWRFMWEyOVdLZkJhSjRpTlFFbk12SG0tcS1SN1QxXzhqM3V2ZkpTeTI0SS02TTJWNjhzSEVmQXVTZzdnTWtxMUh5WC11RjhLTDB5a1VPSTlfNUxYbFF4VE1seG5uTDM3TzNoU1J5RDZzVmZJZ0xONUxIV3FDajRKbXpVRmxRYlY0TmR6VnVfdkgyX0ZsWkdlZUVkN0hiSmgwcndp?oc=5",
-      "published": "2026-11-28T18:36:37+00:00",
-      "region": "إربد",
-      "category": "رياضة",
-      "source": "جريدة الدستور"
-    },
-    {
-      "title": "هيئة تنشيط السياحة الأردنية : نسعى للاستفادة من التجربة المصرية في إدارة المواقع الأثرية - بوابة أخبار اليوم الإلكترونية",
-      "description": "هيئة تنشيط السياحة الأردنية : نسعى للاستفادة من التجربة المصرية في إدارة المواقع الأثرية &nbsp;&nbsp; بوابة أخبار اليوم الإلكترونية",
-      "link": "https://news.google.com/rss/articles/CBMi9wJBVV95cUxNcW5tbWUzYWlNanh6MlJJQUUzOHZOcmJ3Q3JNMGdUcmpKc0F4VWptbnR2NEhEM18wZ0drYjlvaV91SVI2Q1hfbEIyOWxDTmQzSHlrd0hKbnFXSUpzSUMxeTcxaVVCWGNOMDlZbGNwQjZLU25KZWdwdU5vUW5RNXROOUZhQjlQQXlndTJOMUZTa1RMRktxbkJEMnV1Ni14ZW5zZXBOMzRMMUVsZFB5eTdsa3lRMTRjRXd3akE4VkNPYndjUkktZXFPUktvOW1RU2RtZDRBRHNNaVRJYlYxNG1Sd0tZejQzTGRmZXZ3aHg0VkJVOTlzSHUzdHVvdXhURWtjQU1hcGVMMFhscXlRMFhoYkFxeGxHakJFSTJVNkJpNTBWem5kT25lQjBVSVk5WW10ZHRlMWt3V1dQMms0ZjAxMXlVTEVkU2U1UXNFekk0b2lUUjNwdi1yaXNSUFBpU3d4UFhXYXBqNjVCLWdqYmFlTFZmN0pjUW8?oc=5",
-      "published": "2026-11-28T16:45:00+00:00",
-      "region": "الأردن",
-      "category": "سياحة",
-      "source": "بوابة أخبار اليوم الإلكترونية"
-    },
-    {
-      "title": "الوحدات يتصدر الدوري الأردني للمرة الأولى - صحيفة الخليج",
-      "description": "الوحدات يتصدر الدوري الأردني للمرة الأولى &nbsp;&nbsp; صحيفة الخليج",
-      "link": "https://news.google.com/rss/articles/CBMi7wNBVV95cUxOVi1aandwS29qbHhGSHh1dm9RVXk2T19uOTVaWU1mR19LbGVweWFjcVZfVVNGWEszaUFuTDRBQjBuVS1jSzBMS01QYTNHVXoxeEVMS0w3c3BFUHJBMmZJTFdjM19SXzNpME4xYmY3ejdYbXhReTRmbDRScUpGS1VMdnA0QUdRZG84MU9tSUZDQW56RWFUbW40Z2Z0Qy1KYWs1dTRidTlQeS1nU05rS1huaG1EQlF4YU5TeVF4b2I0OGJ4NXFyTENQaHItT1ZYZnI1YTVocEtCTThRSlZlei1lcnc5R2h5TGtDN1NMTGt0RXR2NzhUNUFjclNJOVBjOENPM1UtTlRMXzQtNXotdjduRkVleTRiSHFZRjFxNElBazdvNVRwQ3liRkJObHFGQk1XS01NdzN0d0ZHM1UyT054MWl6amprSWNpd1A4WHZKSzhKWDBuR1JxWndRN1VBaXNOcEhpOUJOck9hYXdhXzFJcjNrNlpBX19YS1V0SUdhaDE1OG9naUZEZkZHU0JHUVo1Z0FXQVJsM1JXbWZaazMzRDNPWGNCYi1TMDE3ckRKTnpxUm5EcVNDMl9BOUNHa2FIX2VuMlVxemtmZFNCOGtqa3lSQ0RHM2NRMDVoQ193TGlDZlh5THNsSXpnMUh5N1U?oc=5",
-      "published": "2026-11-28T10:00:25+00:00",
-      "region": "الأردن",
-      "category": "رياضة",
-      "source": "صحيفة الخليج"
-    },
-    {
-      "title": "موعد مباراة الرمثا ضد الحسين إربد في الدوري الأردني 2026/2027 - 365Scores",
-      "description": "موعد مباراة الرمثا ضد الحسين إربد في الدوري الأردني 2026/2027 &nbsp;&nbsp; 365Scores",
-      "link": "https://news.google.com/rss/articles/CBMi4AJBVV95cUxOSzQ0ZmxsZnhMSnhtNzhFcXNTYS1DVng4dHNtNnZiY29uMWxLcE56N0N0YzdOazZqTnRyNDhnUUpvNDQzYWV6a1RrSHViNkJoT2JmX0pqWXZDUThJOUNHU0VsMExVVUFfTzM0dFFqQTd0cWhXYzl5c0xLQkk3WlFNRGpHUWZNQUhhNnlMTVJLanZUdFVNQm1sZXdvSUMyMnJnSExFNEJTdHptUEhtNUZxUnZCNmdVWW95dGtMT0JjN0d3b3JLVmhDTjBqRk8yR1QtMTRRa3djQ09uWEJMQk8wbmFLTkZROVdzR2xvYng5TjkxeVJPdWFfXzMxRkw5S0x1OGd1LWs4UkRsZUJOclFwQmZNSUpBZFJDaWFXdGdLcm1Dc282VHhzTVF6S0JSdnZWUUpWTm1RZmhoeUdvZjQya2NZSHBWYUUzazUyVWVzWkFselAxT3JXR0ZmQUxUQWo0?oc=5",
-      "published": "2026-11-27T22:07:26+00:00",
-      "region": "إربد",
-      "category": "رياضة",
-      "source": "365Scores"
-    },
-    {
-      "title": "القنوات الناقلة لمباراة الرمثا ضد الحسين إربد في الدوري الأردني للمحترفين - 365Scores",
-      "description": "القنوات الناقلة لمباراة الرمثا ضد الحسين إربد في الدوري الأردني للمحترفين &nbsp;&nbsp; 365Scores",
-      "link": "https://news.google.com/rss/articles/CBMi3gJBVV95cUxOMTBrRGd1cG9YTGw3WF9OWTlhRTZadU14T2dNLTlzbmhUX2FON0w1ZGpzLTJXdWxlZXFhenpZYzRucmZqSFNYT0ZIbUpDVXdfLUNLUGw0MXVHVlJXX1h6TjdoLXJjbV8weXAwSlRRQ1U0dWlkWTlfN08yZFNNZ0NpTnBRRjRCOV9rSmU2eHFXSkV5OXhfMzNmY1U5NkViZ1p5TmZOOHhsUnFlQzBiU0thYkpyaDFhMGpOSk1DMkFqNmRJTDF5VlIyRV9tM1dzRlhhajlZMmpoSEFudHZvTGVQZGtqYVVON1dtdURMYmxJNHAwTGU2UHdEMUxqdS1lOXM4b1J6MlJNVWc3NW81bE5JMmhFaWczV1BiLS1WYkM1OFlXckc1Q3Nzb2NfUlJwUVNweWZiMll5UDFwaVVJVnhNaGZueWRJaWNqNHZBQkdlMTN4blZ4ZkxENWJCUWloQQ?oc=5",
-      "published": "2026-11-27T22:06:17+00:00",
-      "region": "إربد",
-      "category": "رياضة",
-      "source": "365Scores"
+      "category": "أخبار عامة",
+      "source": "رأي اليوم"
     },
     {
       "title": "الرمثا ضد الحسين إربد: الموعد والقنوات الناقلة وتشكيل الفريقين - 365Scores",
